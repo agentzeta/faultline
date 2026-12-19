@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/product.html",
+      "destination": "https://agentzeta.github.io/faultline/product.html",
+      "permanent": false
+    },
+    {
+      "source": "/marketing.html",
+      "destination": "https://agentzeta.github.io/faultline/marketing.html",
+      "permanent": false
+    },
+    {
+      "source": "/showcase.html",
+      "destination": "https://agentzeta.github.io/faultline/showcase.html",
+      "permanent": false
+    }
+  ]
+}
