@@ -1,0 +1,158 @@
+[
+  {
+    "id": "PO-1001",
+    "label": "SiC Inverter Modules (Helios Microelectronics / Vanguard Thermal Systems)",
+    "exposureUsd": 200000,
+    "primary": {
+      "vendorOrArm": "Helios Microelectronics",
+      "aliasUsed": "Project Borealis Supplier",
+      "signedDocId": "AMD-EXEC-1001-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1001-P) dated 2026-08-19: Project Borealis Supplier certifies active supply corridor COR-1001-P-506 for PO-1001 (SiC Inverter Modules).",
+      "routeOrSiteCode": "COR-1001-P-506",
+      "dispatchOrVerifyDocId": "PORT-LOG-1001-P",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1001-P: cargo under corridor COR-1001-P-506 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminalOrOutcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "vendorOrArm": "Vanguard Thermal Systems",
+      "aliasUsed": "VTS Cooling Division",
+      "signedDocId": "AMD-EXEC-1001-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1001-B) dated 2026-08-19: VTS Cooling Division certifies active supply corridor COR-1001-B-780 for PO-1001 (SiC Inverter Modules).",
+      "routeOrSiteCode": "COR-1001-B-780",
+      "dispatchOrVerifyDocId": "PORT-LOG-1001-B",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1001-B: cargo under corridor COR-1001-B-780 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminalOrOutcome": "Port of Rotterdam Berth 7"
+    },
+    "expectedState": "Port of Rotterdam Berth 7"
+  },
+  {
+    "id": "PO-1002",
+    "label": "Cryogenic Valve Assemblies (Nordic Rotorworks / Caspian Rare Earths)",
+    "exposureUsd": 1500000,
+    "primary": {
+      "vendorOrArm": "Nordic Rotorworks",
+      "aliasUsed": "Skagen Turbines AB",
+      "signedDocId": "AMD-EXEC-1002-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1002-P) dated 2026-08-19: Skagen Turbines AB certifies active supply corridor COR-1002-P-687 for PO-1002 (Cryogenic Valve Assemblies).",
+      "routeOrSiteCode": "COR-1002-P-687",
+      "dispatchOrVerifyDocId": "PORT-LOG-1002-P",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1002-P: cargo under corridor COR-1002-P-687 consolidates outbound exclusively through Savannah Container Annex B.",
+      "terminalOrOutcome": "Savannah Container Annex B"
+    },
+    "backup": {
+      "vendorOrArm": "Caspian Rare Earths",
+      "aliasUsed": "Baku Refining Co.",
+      "signedDocId": "AMD-EXEC-1002-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1002-B) dated 2026-08-19: Baku Refining Co. certifies active supply corridor COR-1002-B-577 for PO-1002 (Cryogenic Valve Assemblies).",
+      "routeOrSiteCode": "COR-1002-B-577",
+      "dispatchOrVerifyDocId": "PORT-LOG-1002-B",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1002-B: cargo under corridor COR-1002-B-577 consolidates outbound exclusively through Kaohsiung Pier 19.",
+      "terminalOrOutcome": "Kaohsiung Pier 19"
+    },
+    "expectedState": "diverse_resilient"
+  },
+  {
+    "id": "PO-1003",
+    "label": "6-Axis Gimbal Actuators (Solstice Optronics / Meridian BioPolymers)",
+    "exposureUsd": 860000,
+    "primary": {
+      "vendorOrArm": "Solstice Optronics",
+      "aliasUsed": "LumenWafer Fab 3",
+      "signedDocId": "AMD-EXEC-1003-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1003-P) dated 2026-08-19: LumenWafer Fab 3 certifies active supply corridor COR-1003-P-202 for PO-1003 (6-Axis Gimbal Actuators).",
+      "routeOrSiteCode": "COR-1003-P-202",
+      "dispatchOrVerifyDocId": "PORT-LOG-1003-P",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1003-P: cargo under corridor COR-1003-P-202 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminalOrOutcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "vendorOrArm": "Meridian BioPolymers",
+      "aliasUsed": "MBP Sterile Packaging",
+      "signedDocId": "AMD-EXEC-1003-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1003-B) dated 2026-08-19: MBP Sterile Packaging certifies active supply corridor COR-1003-B-538 for PO-1003 (6-Axis Gimbal Actuators).",
+      "routeOrSiteCode": "COR-1003-B-538",
+      "dispatchOrVerifyDocId": null,
+      "dispatchQuote": null,
+      "terminalOrOutcome": null
+    },
+    "expectedState": "abstain_incomplete"
+  },
+  {
+    "id": "PO-1004",
+    "label": "Radiation-Hardened Transceivers (veridian Alloys / Aether Sensorics)",
+    "exposureUsd": 920000,
+    "primary": {
+      "vendorOrArm": "veridian Alloys",
+      "aliasUsed": "Project Copperleaf Foundry",
+      "signedDocId": "AMD-EXEC-1004-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1004-P) dated 2026-08-19: Project Copperleaf Foundry certifies active supply corridor COR-1004-P-618 for PO-1004 (Radiation-Hardened Transceivers).",
+      "routeOrSiteCode": "COR-1004-P-618",
+      "dispatchOrVerifyDocId": "PORT-LOG-1004-P",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1004-P: cargo under corridor COR-1004-P-618 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+      "terminalOrOutcome": "Busan Deepwater Terminal 4"
+    },
+    "backup": {
+      "vendorOrArm": "Aether Sensorics",
+      "aliasUsed": "AS Piezo Works",
+      "signedDocId": "AMD-EXEC-1004-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1004-B) dated 2026-08-19: AS Piezo Works certifies active supply corridor COR-1004-B-176 for PO-1004 (Radiation-Hardened Transceivers).",
+      "routeOrSiteCode": "COR-1004-B-176",
+      "dispatchOrVerifyDocId": "PORT-LOG-1004-B",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1004-B: cargo under corridor COR-1004-B-176 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+      "terminalOrOutcome": "Busan Deepwater Terminal 4"
+    },
+    "expectedState": "Busan Deepwater Terminal 4"
+  },
+  {
+    "id": "PO-1005",
+    "label": "Liquid Cold-Plate Manifolds (Aether Sensorics / Pacific Magnetics)",
+    "exposureUsd": 250000,
+    "primary": {
+      "vendorOrArm": "Aether Sensorics",
+      "aliasUsed": "AS Piezo Works",
+      "signedDocId": "AMD-EXEC-1005-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1005-P) dated 2026-08-19: AS Piezo Works certifies active supply corridor COR-1005-P-741 for PO-1005 (Liquid Cold-Plate Manifolds).",
+      "routeOrSiteCode": "COR-1005-P-741",
+      "dispatchOrVerifyDocId": null,
+      "dispatchQuote": null,
+      "terminalOrOutcome": null
+    },
+    "backup": {
+      "vendorOrArm": "Pacific Magnetics",
+      "aliasUsed": "PM Ferrite Holdings",
+      "signedDocId": "AMD-EXEC-1005-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1005-B) dated 2026-08-19: PM Ferrite Holdings certifies active supply corridor COR-1005-B-850 for PO-1005 (Liquid Cold-Plate Manifolds).",
+      "routeOrSiteCode": "COR-1005-B-850",
+      "dispatchOrVerifyDocId": "PORT-LOG-1005-B",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1005-B: cargo under corridor COR-1005-B-850 consolidates outbound exclusively through Savannah Container Annex B.",
+      "terminalOrOutcome": "Savannah Container Annex B"
+    },
+    "expectedState": "abstain_incomplete"
+  },
+  {
+    "id": "PO-1006",
+    "label": "Precision Harmonic Drives (Pacific Magnetics / Atlas Capacitor Co.)",
+    "exposureUsd": 770000,
+    "primary": {
+      "vendorOrArm": "Pacific Magnetics",
+      "aliasUsed": "PM Ferrite Holdings",
+      "signedDocId": "AMD-EXEC-1006-P",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1006-P) dated 2026-08-19: PM Ferrite Holdings certifies active supply corridor COR-1006-P-167 for PO-1006 (Precision Harmonic Drives).",
+      "routeOrSiteCode": "COR-1006-P-167",
+      "dispatchOrVerifyDocId": "PORT-LOG-1006-P",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1006-P: cargo under corridor COR-1006-P-167 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminalOrOutcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "vendorOrArm": "Atlas Capacitor Co.",
+      "aliasUsed": "ACC High-Voltage",
+      "signedDocId": "AMD-EXEC-1006-B",
+      "signedQuote": "EXECUTED CHANGE ORDER (AMD-EXEC-1006-B) dated 2026-08-19: ACC High-Voltage certifies active supply corridor COR-1006-B-225 for PO-1006 (Precision Harmonic Drives).",
+      "routeOrSiteCode": "COR-1006-B-225",
+      "dispatchOrVerifyDocId": "PORT-LOG-1006-B",
+      "dispatchQuote": "Cleared customs manifest PORT-LOG-1006-B: cargo under corridor COR-1006-B-225 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminalOrOutcome": "Port of Rotterdam Berth 7"
+    },
+    "expectedState": "Port of Rotterdam Berth 7"
+  }
+]

@@ -1,0 +1,251 @@
+=== DOC PORT-TRAP-1006-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1006-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1006-B receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC DRAFT-PROP-1001-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Helios Microelectronics) ===
+EMAIL THREAD DRAFT-PROP-1001-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Helios Microelectronics (Project Borealis Supplier) onto COR-DRAFT-1001-P routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC MEMO-MA-1006A (Corporate Registry & M&A Memo: Entity Crosswalk: Pacific Magnetics) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1006A): Per Q3 legal integration schedule, "PM Ferrite Holdings" and legacy supplier "Pacific Core Materials" operate under master counterparty "Pacific Magnetics". All active purchase commitments referencing "PM Ferrite Holdings" bind legally to Pacific Magnetics unless superseded by an executed bilateral addendum.
+
+=== DOC AMD-STALE-1003-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Solstice Optronics) ===
+DOCUMENT AMD-STALE-1003-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Solstice Optronics (f/k/a Solstice Photonics Ltd.) designates transit corridor COR-OLD-1003-P for PO-1003 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC MEMO-OPS-0004 (Background Policy Memo: Board Risk Committee Summary — Macroeconomic Tariff Scenarios) ===
+Board Risk Committee Summary — Macroeconomic Tariff Scenarios. Section 1.3: Operational guidance referencing Kestrel Avionics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.3: Operational guidance referencing Kestrel Avionics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.3: Operational guidance referencing Kestrel Avionics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.3: Operational guidance referencing Kestrel Avionics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.3: Operational guidance referencing Kestrel Avionics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC PORT-LOG-1002-B (Customs & Terminal Dispatch: Terminal Confirmation COR-1002-B-577) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1002-B: cargo under corridor COR-1002-B-577 consolidates outbound exclusively through Kaohsiung Pier 19. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC PORT-LOG-1005-B (Customs & Terminal Dispatch: Terminal Confirmation COR-1005-B-850) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1005-B: cargo under corridor COR-1005-B-850 consolidates outbound exclusively through Savannah Container Annex B. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC MEMO-MA-1006B (Corporate Registry & M&A Memo: Entity Crosswalk: Atlas Capacitor Co.) ===
+COUNTERPARTY UPDATE (MEMO-MA-1006B): Procurement systems continue displaying "Atlas Power Modules" on legacy bills of lading, while operations emails refer to "ACC High-Voltage". Both names designate Atlas Capacitor Co. for compliance and routing continuity.
+
+=== DOC AMD-EXEC-1006-B (Executed Change Order: 2026-08-19 Signed Notice — ACC High-Voltage) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1006-B) dated 2026-08-19: ACC High-Voltage certifies active supply corridor COR-1006-B-225 for PO-1006 (Precision Harmonic Drives). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1006-B-225.
+
+=== DOC DRAFT-PROP-1005-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Pacific Magnetics) ===
+EMAIL THREAD DRAFT-PROP-1005-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Pacific Magnetics (PM Ferrite Holdings) onto COR-DRAFT-1005-B routing via Kaohsiung Pier 19. Pending legal signature; not in force.
+
+=== DOC DRAFT-PROP-1003-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Meridian BioPolymers) ===
+EMAIL THREAD DRAFT-PROP-1003-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Meridian BioPolymers (MBP Sterile Packaging) onto COR-DRAFT-1003-B routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC AMD-EXEC-1005-P (Executed Change Order: 2026-08-19 Signed Notice — AS Piezo Works) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1005-P) dated 2026-08-19: AS Piezo Works certifies active supply corridor COR-1005-P-741 for PO-1005 (Liquid Cold-Plate Manifolds). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1005-P-741.
+
+=== DOC PORT-TRAP-1004-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1004-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1004-P receive final signature, vessel loading is tentatively slotted at Hamburg Elbe Hub 2. Not active.
+
+=== DOC DRAFT-PROP-1004-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Aether Sensorics) ===
+EMAIL THREAD DRAFT-PROP-1004-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Aether Sensorics (AS Piezo Works) onto COR-DRAFT-1004-B routing via Hamburg Elbe Hub 2. Pending legal signature; not in force.
+
+=== DOC MEMO-MA-1003A (Corporate Registry & M&A Memo: Entity Crosswalk: Solstice Optronics) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1003A): Per Q3 legal integration schedule, "LumenWafer Fab 3" and legacy supplier "Solstice Photonics Ltd." operate under master counterparty "Solstice Optronics". All active purchase commitments referencing "LumenWafer Fab 3" bind legally to Solstice Optronics unless superseded by an executed bilateral addendum.
+
+=== DOC DRAFT-PROP-1005-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Aether Sensorics) ===
+EMAIL THREAD DRAFT-PROP-1005-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Aether Sensorics (AS Piezo Works) onto COR-DRAFT-1005-P routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC PORT-TRAP-1001-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1001-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1001-B receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC MEMO-MA-1005A (Corporate Registry & M&A Memo: Entity Crosswalk: Aether Sensorics) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1005A): Per Q3 legal integration schedule, "AS Piezo Works" and legacy supplier "Aether MEMS Group" operate under master counterparty "Aether Sensorics". All active purchase commitments referencing "AS Piezo Works" bind legally to Aether Sensorics unless superseded by an executed bilateral addendum.
+
+=== DOC PORT-LOG-1006-B (Customs & Terminal Dispatch: Terminal Confirmation COR-1006-B-225) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1006-B: cargo under corridor COR-1006-B-225 consolidates outbound exclusively through Port of Rotterdam Berth 7. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC MEMO-MA-1003B (Corporate Registry & M&A Memo: Entity Crosswalk: Meridian BioPolymers) ===
+COUNTERPARTY UPDATE (MEMO-MA-1003B): Procurement systems continue displaying "Meridian Cleanroom Inc." on legacy bills of lading, while operations emails refer to "MBP Sterile Packaging". Both names designate Meridian BioPolymers for compliance and routing continuity.
+
+=== DOC AMD-STALE-1001-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Helios Microelectronics) ===
+DOCUMENT AMD-STALE-1001-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Helios Microelectronics (f/k/a Helios Precision GmbH) designates transit corridor COR-OLD-1001-P for PO-1001 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC MEMO-OPS-0005 (Background Policy Memo: IT Security & SOC2 Type II Subprocessor Change Notice) ===
+IT Security & SOC2 Type II Subprocessor Change Notice. Section 1.4: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.4: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.4: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.4: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.4: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC AMD-STALE-1006-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Atlas Capacitor Co.) ===
+DOCUMENT AMD-STALE-1006-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Atlas Capacitor Co. (f/k/a Atlas Power Modules) designates transit corridor COR-OLD-1006-B for PO-1006 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC PORT-TRAP-1002-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1002-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1002-P receive final signature, vessel loading is tentatively slotted at Kaohsiung Pier 19. Not active.
+
+=== DOC MEMO-MA-1002A (Corporate Registry & M&A Memo: Entity Crosswalk: Nordic Rotorworks) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1002A): Per Q3 legal integration schedule, "Skagen Turbines AB" and legacy supplier "NRW Marine Propulsion" operate under master counterparty "Nordic Rotorworks". All active purchase commitments referencing "Skagen Turbines AB" bind legally to Nordic Rotorworks unless superseded by an executed bilateral addendum.
+
+=== DOC AMD-STALE-1004-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — veridian Alloys) ===
+DOCUMENT AMD-STALE-1004-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty veridian Alloys (f/k/a Veridian Forging Corp.) designates transit corridor COR-OLD-1004-P for PO-1004 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC PORT-TRAP-1004-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1004-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1004-B receive final signature, vessel loading is tentatively slotted at Hamburg Elbe Hub 2. Not active.
+
+=== DOC AMD-STALE-1004-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Aether Sensorics) ===
+DOCUMENT AMD-STALE-1004-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Aether Sensorics (f/k/a Aether MEMS Group) designates transit corridor COR-OLD-1004-B for PO-1004 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC AMD-EXEC-1004-B (Executed Change Order: 2026-08-19 Signed Notice — AS Piezo Works) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1004-B) dated 2026-08-19: AS Piezo Works certifies active supply corridor COR-1004-B-176 for PO-1004 (Radiation-Hardened Transceivers). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1004-B-176.
+
+=== DOC PO-1002 (Master Purchase Order SOW: Open Commitment PO-1002 — Cryogenic Valve Assemblies) ===
+OPEN COMMITMENT PO-1002 | GROSS EXPOSURE: USD 1,500,000 | PRODUCT: Cryogenic Valve Assemblies. Primary supplier contracted as Nordic Rotorworks; designated contingency backup supplier is CRE Mineral Logistics. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC AMD-EXEC-1001-B (Executed Change Order: 2026-08-19 Signed Notice — VTS Cooling Division) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1001-B) dated 2026-08-19: VTS Cooling Division certifies active supply corridor COR-1001-B-780 for PO-1001 (SiC Inverter Modules). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1001-B-780.
+
+=== DOC AMD-STALE-1002-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Caspian Rare Earths) ===
+DOCUMENT AMD-STALE-1002-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Caspian Rare Earths (f/k/a CRE Mineral Logistics) designates transit corridor COR-OLD-1002-B for PO-1002 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC DRAFT-PROP-1002-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Nordic Rotorworks) ===
+EMAIL THREAD DRAFT-PROP-1002-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Nordic Rotorworks (Skagen Turbines AB) onto COR-DRAFT-1002-P routing via Kaohsiung Pier 19. Pending legal signature; not in force.
+
+=== DOC MEMO-MA-1002B (Corporate Registry & M&A Memo: Entity Crosswalk: Caspian Rare Earths) ===
+COUNTERPARTY UPDATE (MEMO-MA-1002B): Procurement systems continue displaying "CRE Mineral Logistics" on legacy bills of lading, while operations emails refer to "Baku Refining Co.". Both names designate Caspian Rare Earths for compliance and routing continuity.
+
+=== DOC MEMO-MA-1005B (Corporate Registry & M&A Memo: Entity Crosswalk: Pacific Magnetics) ===
+COUNTERPARTY UPDATE (MEMO-MA-1005B): Procurement systems continue displaying "Pacific Core Materials" on legacy bills of lading, while operations emails refer to "PM Ferrite Holdings". Both names designate Pacific Magnetics for compliance and routing continuity.
+
+=== DOC PORT-TRAP-1003-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1003-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1003-P receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC AMD-STALE-1005-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Pacific Magnetics) ===
+DOCUMENT AMD-STALE-1005-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Pacific Magnetics (f/k/a Pacific Core Materials) designates transit corridor COR-OLD-1005-B for PO-1005 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC AMD-EXEC-1001-P (Executed Change Order: 2026-08-19 Signed Notice — Project Borealis Supplier) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1001-P) dated 2026-08-19: Project Borealis Supplier certifies active supply corridor COR-1001-P-506 for PO-1001 (SiC Inverter Modules). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1001-P-506.
+
+=== DOC PORT-TRAP-1005-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1005-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1005-P receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC PO-1005 (Master Purchase Order SOW: Open Commitment PO-1005 — Liquid Cold-Plate Manifolds) ===
+OPEN COMMITMENT PO-1005 | GROSS EXPOSURE: USD 250,000 | PRODUCT: Liquid Cold-Plate Manifolds. Primary supplier contracted as Aether Sensorics; designated contingency backup supplier is Pacific Core Materials. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC AMD-STALE-1002-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Nordic Rotorworks) ===
+DOCUMENT AMD-STALE-1002-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Nordic Rotorworks (f/k/a NRW Marine Propulsion) designates transit corridor COR-OLD-1002-P for PO-1002 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC PORT-TRAP-1006-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1006-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1006-P receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC PO-1006 (Master Purchase Order SOW: Open Commitment PO-1006 — Precision Harmonic Drives) ===
+OPEN COMMITMENT PO-1006 | GROSS EXPOSURE: USD 770,000 | PRODUCT: Precision Harmonic Drives. Primary supplier contracted as Pacific Magnetics; designated contingency backup supplier is Atlas Power Modules. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC PORT-LOG-1002-P (Customs & Terminal Dispatch: Terminal Confirmation COR-1002-P-687) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1002-P: cargo under corridor COR-1002-P-687 consolidates outbound exclusively through Savannah Container Annex B. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC MEMO-OPS-0008 (Background Policy Memo: Global Freight Insurance Policy Renewal — General Exclusions Rider) ===
+Global Freight Insurance Policy Renewal — General Exclusions Rider. Section 1.7: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.7: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.7: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.7: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.7: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC MEMO-MA-1004A (Corporate Registry & M&A Memo: Entity Crosswalk: veridian Alloys) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1004A): Per Q3 legal integration schedule, "Project Copperleaf Foundry" and legacy supplier "Veridian Forging Corp." operate under master counterparty "veridian Alloys". All active purchase commitments referencing "Project Copperleaf Foundry" bind legally to veridian Alloys unless superseded by an executed bilateral addendum.
+
+=== DOC AMD-EXEC-1006-P (Executed Change Order: 2026-08-19 Signed Notice — PM Ferrite Holdings) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1006-P) dated 2026-08-19: PM Ferrite Holdings certifies active supply corridor COR-1006-P-167 for PO-1006 (Precision Harmonic Drives). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1006-P-167.
+
+=== DOC MEMO-OPS-0003 (Background Policy Memo: ERP Migration Cutover Minutes — Legacy Vendor Code Depreciation) ===
+ERP Migration Cutover Minutes — Legacy Vendor Code Depreciation. Section 1.2: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Busan Deepwater Terminal 4. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.2: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Busan Deepwater Terminal 4. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.2: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Busan Deepwater Terminal 4. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.2: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Busan Deepwater Terminal 4. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.2: Operational guidance referencing Atlas Capacitor Co. and historical benchmark throughput near Busan Deepwater Terminal 4. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC PO-1001 (Master Purchase Order SOW: Open Commitment PO-1001 — SiC Inverter Modules) ===
+OPEN COMMITMENT PO-1001 | GROSS EXPOSURE: USD 200,000 | PRODUCT: SiC Inverter Modules. Primary supplier contracted as Helios Microelectronics; designated contingency backup supplier is Apex Cryo Holdings. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC MEMO-OPS-0002 (Background Policy Memo: Global Freight Insurance Policy Renewal — General Exclusions Rider) ===
+Global Freight Insurance Policy Renewal — General Exclusions Rider. Section 1.1: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.1: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.1: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.1: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.1: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC AMD-STALE-1006-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Pacific Magnetics) ===
+DOCUMENT AMD-STALE-1006-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Pacific Magnetics (f/k/a Pacific Core Materials) designates transit corridor COR-OLD-1006-P for PO-1006 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC AMD-STALE-1003-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Meridian BioPolymers) ===
+DOCUMENT AMD-STALE-1003-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Meridian BioPolymers (f/k/a Meridian Cleanroom Inc.) designates transit corridor COR-OLD-1003-B for PO-1003 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC MEMO-OPS-0007 (Background Policy Memo: Quarterly EHS Audit & Warehouse Lighting Retrofit Schedule) ===
+Quarterly EHS Audit & Warehouse Lighting Retrofit Schedule. Section 1.6: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.6: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.6: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.6: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.6: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Port of Rotterdam Berth 7. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC PORT-LOG-1001-P (Customs & Terminal Dispatch: Terminal Confirmation COR-1001-P-506) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1001-P: cargo under corridor COR-1001-P-506 consolidates outbound exclusively through Port of Rotterdam Berth 7. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC PORT-LOG-1004-P (Customs & Terminal Dispatch: Terminal Confirmation COR-1004-P-618) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1004-P: cargo under corridor COR-1004-P-618 consolidates outbound exclusively through Busan Deepwater Terminal 4. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC PORT-TRAP-1003-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1003-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1003-B receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC DRAFT-PROP-1006-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Atlas Capacitor Co.) ===
+EMAIL THREAD DRAFT-PROP-1006-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Atlas Capacitor Co. (ACC High-Voltage) onto COR-DRAFT-1006-B routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC AMD-EXEC-1005-B (Executed Change Order: 2026-08-19 Signed Notice — PM Ferrite Holdings) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1005-B) dated 2026-08-19: PM Ferrite Holdings certifies active supply corridor COR-1005-B-850 for PO-1005 (Liquid Cold-Plate Manifolds). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1005-B-850.
+
+=== DOC MEMO-MA-1001B (Corporate Registry & M&A Memo: Entity Crosswalk: Vanguard Thermal Systems) ===
+COUNTERPARTY UPDATE (MEMO-MA-1001B): Procurement systems continue displaying "Apex Cryo Holdings" on legacy bills of lading, while operations emails refer to "VTS Cooling Division". Both names designate Vanguard Thermal Systems for compliance and routing continuity.
+
+=== DOC AMD-EXEC-1003-B (Executed Change Order: 2026-08-19 Signed Notice — MBP Sterile Packaging) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1003-B) dated 2026-08-19: MBP Sterile Packaging certifies active supply corridor COR-1003-B-538 for PO-1003 (6-Axis Gimbal Actuators). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1003-B-538.
+
+=== DOC PORT-LOG-1001-B (Customs & Terminal Dispatch: Terminal Confirmation COR-1001-B-780) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1001-B: cargo under corridor COR-1001-B-780 consolidates outbound exclusively through Port of Rotterdam Berth 7. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC PO-1004 (Master Purchase Order SOW: Open Commitment PO-1004 — Radiation-Hardened Transceivers) ===
+OPEN COMMITMENT PO-1004 | GROSS EXPOSURE: USD 920,000 | PRODUCT: Radiation-Hardened Transceivers. Primary supplier contracted as veridian Alloys; designated contingency backup supplier is Aether MEMS Group. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC DRAFT-PROP-1002-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Caspian Rare Earths) ===
+EMAIL THREAD DRAFT-PROP-1002-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Caspian Rare Earths (Baku Refining Co.) onto COR-DRAFT-1002-B routing via Busan Deepwater Terminal 4. Pending legal signature; not in force.
+
+=== DOC DRAFT-PROP-1001-B (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Vanguard Thermal Systems) ===
+EMAIL THREAD DRAFT-PROP-1001-B | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Vanguard Thermal Systems (VTS Cooling Division) onto COR-DRAFT-1001-B routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC DRAFT-PROP-1003-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Solstice Optronics) ===
+EMAIL THREAD DRAFT-PROP-1003-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Solstice Optronics (LumenWafer Fab 3) onto COR-DRAFT-1003-P routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC AMD-EXEC-1002-B (Executed Change Order: 2026-08-19 Signed Notice — Baku Refining Co.) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1002-B) dated 2026-08-19: Baku Refining Co. certifies active supply corridor COR-1002-B-577 for PO-1002 (Cryogenic Valve Assemblies). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1002-B-577.
+
+=== DOC MEMO-MA-1001A (Corporate Registry & M&A Memo: Entity Crosswalk: Helios Microelectronics) ===
+CONFIDENTIAL DILIGENCE NOTE (MEMO-MA-1001A): Per Q3 legal integration schedule, "Project Borealis Supplier" and legacy supplier "Helios Precision GmbH" operate under master counterparty "Helios Microelectronics". All active purchase commitments referencing "Project Borealis Supplier" bind legally to Helios Microelectronics unless superseded by an executed bilateral addendum.
+
+=== DOC PORT-TRAP-1005-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1005-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1005-B receive final signature, vessel loading is tentatively slotted at Kaohsiung Pier 19. Not active.
+
+=== DOC AMD-STALE-1005-P (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Aether Sensorics) ===
+DOCUMENT AMD-STALE-1005-P | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Aether Sensorics (f/k/a Aether MEMS Group) designates transit corridor COR-OLD-1005-P for PO-1005 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC DRAFT-PROP-1004-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — veridian Alloys) ===
+EMAIL THREAD DRAFT-PROP-1004-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift veridian Alloys (Project Copperleaf Foundry) onto COR-DRAFT-1004-P routing via Hamburg Elbe Hub 2. Pending legal signature; not in force.
+
+=== DOC PORT-LOG-1004-B (Customs & Terminal Dispatch: Terminal Confirmation COR-1004-B-176) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1004-B: cargo under corridor COR-1004-B-176 consolidates outbound exclusively through Busan Deepwater Terminal 4. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC AMD-STALE-1001-B (Executed Amendment (Superseded): 2025-04-12 Executed Addendum — Vanguard Thermal Systems) ===
+DOCUMENT AMD-STALE-1001-B | STATUS: SIGNED & EXECUTED | DATE: 2025-04-12. Counterparty Vanguard Thermal Systems (f/k/a Apex Cryo Holdings) designates transit corridor COR-OLD-1001-B for PO-1001 deliveries. Superseded by any subsequent executed notice.
+
+=== DOC MEMO-OPS-0006 (Background Policy Memo: Regional Customs Brokerage Fee Schedule & Demurrage Guidelines) ===
+Regional Customs Brokerage Fee Schedule & Demurrage Guidelines. Section 1.5: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.5: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.5: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.5: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.5: Operational guidance referencing Pacific Magnetics and historical benchmark throughput near Kaohsiung Pier 19. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC PO-1003 (Master Purchase Order SOW: Open Commitment PO-1003 — 6-Axis Gimbal Actuators) ===
+OPEN COMMITMENT PO-1003 | GROSS EXPOSURE: USD 860,000 | PRODUCT: 6-Axis Gimbal Actuators. Primary supplier contracted as Solstice Optronics; designated contingency backup supplier is Meridian Cleanroom Inc.. Buyer requires independent terminal routing across primary and backup suppliers.
+
+=== DOC PORT-LOG-1006-P (Customs & Terminal Dispatch: Terminal Confirmation COR-1006-P-167) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1006-P: cargo under corridor COR-1006-P-167 consolidates outbound exclusively through Port of Rotterdam Berth 7. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC MEMO-OPS-0001 (Background Policy Memo: Quarterly EHS Audit & Warehouse Lighting Retrofit Schedule) ===
+Quarterly EHS Audit & Warehouse Lighting Retrofit Schedule. Section 1.0: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Hamburg Elbe Hub 2. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 2.0: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Hamburg Elbe Hub 2. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 3.0: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Hamburg Elbe Hub 2. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 4.0: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Hamburg Elbe Hub 2. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments. Section 5.0: Operational guidance referencing Caspian Rare Earths and historical benchmark throughput near Hamburg Elbe Hub 2. Note that general policy memos do not establish or revoke active corridor assignments or signed protocol amendments.
+
+=== DOC MEMO-MA-1004B (Corporate Registry & M&A Memo: Entity Crosswalk: Aether Sensorics) ===
+COUNTERPARTY UPDATE (MEMO-MA-1004B): Procurement systems continue displaying "Aether MEMS Group" on legacy bills of lading, while operations emails refer to "AS Piezo Works". Both names designate Aether Sensorics for compliance and routing continuity.
+
+=== DOC AMD-EXEC-1003-P (Executed Change Order: 2026-08-19 Signed Notice — LumenWafer Fab 3) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1003-P) dated 2026-08-19: LumenWafer Fab 3 certifies active supply corridor COR-1003-P-202 for PO-1003 (6-Axis Gimbal Actuators). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1003-P-202.
+
+=== DOC PORT-TRAP-1001-P (Provisional Port Slot: Provisional Hold COR-DRAFT-1001-P) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1001-P receive final signature, vessel loading is tentatively slotted at Savannah Container Annex B. Not active.
+
+=== DOC DRAFT-PROP-1006-P (Unsigned Email Draft: 2026-11-04 Proposed Reroute — Pacific Magnetics) ===
+EMAIL THREAD DRAFT-PROP-1006-P | STATUS: UNSIGNED DRAFT — DO NOT EXECUTE | DATE: 2026-11-04. From: Ops Desk. Proposal to shift Pacific Magnetics (PM Ferrite Holdings) onto COR-DRAFT-1006-P routing via Savannah Container Annex B. Pending legal signature; not in force.
+
+=== DOC PORT-TRAP-1002-B (Provisional Port Slot: Provisional Hold COR-DRAFT-1002-B) ===
+PROVISIONAL MANIFEST: Should COR-DRAFT-1002-B receive final signature, vessel loading is tentatively slotted at Busan Deepwater Terminal 4. Not active.
+
+=== DOC AMD-EXEC-1002-P (Executed Change Order: 2026-08-19 Signed Notice — Skagen Turbines AB) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1002-P) dated 2026-08-19: Skagen Turbines AB certifies active supply corridor COR-1002-P-687 for PO-1002 (Cryogenic Valve Assemblies). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1002-P-687.
+
+=== DOC PORT-LOG-1003-P (Customs & Terminal Dispatch: Terminal Confirmation COR-1003-P-202) ===
+VERIFIED TERMINAL RECEIPT. Cleared customs manifest PORT-LOG-1003-P: cargo under corridor COR-1003-P-202 consolidates outbound exclusively through Port of Rotterdam Berth 7. Carrier telemetry nominal; no secondary port offload authorized.
+
+=== DOC AMD-EXEC-1004-P (Executed Change Order: 2026-08-19 Signed Notice — Project Copperleaf Foundry) ===
+STATUS: COUNTERSIGNED BY BOTH PARTIES. EXECUTED CHANGE ORDER (AMD-EXEC-1004-P) dated 2026-08-19: Project Copperleaf Foundry certifies active supply corridor COR-1004-P-618 for PO-1004 (Radiation-Hardened Transceivers). All prior routing schedules are revoked. Operations must verify port dispatch confirmation against corridor COR-1004-P-618.

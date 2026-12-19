@@ -1,0 +1,53 @@
+{
+  "name": "Chunked Top-5 Lexical RAG Baseline",
+  "methodSummary": "Splits corpus into 2500-char chunks (84 total) and retrieves top-5 chunks per query without full-archive context.",
+  "exactMatches": 0,
+  "totalOrders": 6,
+  "accuracyPct": 0,
+  "elapsedMs": 2,
+  "notes": "Top-K chunks retrieved primary order memos and distractors while missing 2nd-hop alias crosswalks or customs dispatches.",
+  "predictions": {
+    "PO-1001": {
+      "orderId": "PO-1001",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1001",
+      "backupSignedDocId": "PO-1006"
+    },
+    "PO-1002": {
+      "orderId": "PO-1002",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1002",
+      "backupSignedDocId": "PO-1005"
+    },
+    "PO-1003": {
+      "orderId": "PO-1003",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1003",
+      "backupSignedDocId": "PO-1002"
+    },
+    "PO-1004": {
+      "orderId": "PO-1004",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1004",
+      "backupSignedDocId": "PO-1005"
+    },
+    "PO-1005": {
+      "orderId": "PO-1005",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1005",
+      "backupSignedDocId": "PO-1006"
+    },
+    "PO-1006": {
+      "orderId": "PO-1006",
+      "primaryTerminal": null,
+      "backupTerminal": null,
+      "primarySignedDocId": "PO-1006",
+      "backupSignedDocId": "PO-1005"
+    }
+  }
+}

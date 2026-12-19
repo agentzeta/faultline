@@ -1,0 +1,27 @@
+{
+  "model": "subq-savant-1.4",
+  "label": "faultline_enterprise-demo-seed19",
+  "scale": "demo",
+  "mode": "faultline_enterprise",
+  "seed": 19,
+  "reasoning_effort": "low",
+  "max_tokens_requested": 32000,
+  "finish_reason": "stop",
+  "saw_done": true,
+  "elapsed_seconds": 139.55,
+  "prompt_tokens": 58657,
+  "completion_tokens": 21886,
+  "reasoning_tokens": 14918,
+  "total_tokens": 80543,
+  "raw_usage": {
+    "prompt_tokens": 58657,
+    "completion_tokens": 21886,
+    "total_tokens": 80543,
+    "prompt_tokens_details": {
+      "cached_tokens": 58624
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14918
+    }
+  }
+}

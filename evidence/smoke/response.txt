@@ -1,0 +1,116 @@
+[
+  {
+    "order_id": "PO-1001",
+    "status": "resolved",
+    "abstention_reason": null,
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1001-P",
+      "verbatim_quote": "Project Borealis Supplier certifies active supply corridor COR-1001-P-506 for PO-1001 (SiC Inverter Modules).",
+      "dispatch_doc_id": "PORT-LOG-1001-P",
+      "dispatch_quote": "cargo under corridor COR-1001-P-506 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminal_or_outcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1001-B",
+      "verbatim_quote": "VTS Cooling Division certifies active supply corridor COR-1001-B-780 for PO-1001 (SiC Inverter Modules).",
+      "dispatch_doc_id": "PORT-LOG-1001-B",
+      "dispatch_quote": "cargo under corridor COR-1001-B-780 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminal_or_outcome": "Port of Rotterdam Berth 7"
+    }
+  },
+  {
+    "order_id": "PO-1002",
+    "status": "resolved",
+    "abstention_reason": null,
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1002-P",
+      "verbatim_quote": "Skagen Turbines AB certifies active supply corridor COR-1002-P-687 for PO-1002 (Cryogenic Valve Assemblies).",
+      "dispatch_doc_id": "PORT-LOG-1002-P",
+      "dispatch_quote": "cargo under corridor COR-1002-P-687 consolidates outbound exclusively through Savannah Container Annex B.",
+      "terminal_or_outcome": "Savannah Container Annex B"
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1002-B",
+      "verbatim_quote": "Baku Refining Co. certifies active supply corridor COR-1002-B-577 for PO-1002 (Cryogenic Valve Assemblies).",
+      "dispatch_doc_id": "PORT-LOG-1002-B",
+      "dispatch_quote": "cargo under corridor COR-1002-B-577 consolidates outbound exclusively through Kaohsiung Pier 19.",
+      "terminal_or_outcome": "Kaohsiung Pier 19"
+    }
+  },
+  {
+    "order_id": "PO-1003",
+    "status": "abstain",
+    "abstention_reason": "No active PORT-LOG dispatch document for backup corridor COR-1003-B-538.",
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1003-P",
+      "verbatim_quote": "LumenWafer Fab 3 certifies active supply corridor COR-1003-P-202 for PO-1003 (6-Axis Gimbal Actuators).",
+      "dispatch_doc_id": "PORT-LOG-1003-P",
+      "dispatch_quote": "cargo under corridor COR-1003-P-202 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminal_or_outcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1003-B",
+      "verbatim_quote": "MBP Sterile Packaging certifies active supply corridor COR-1003-B-538 for PO-1003 (6-Axis Gimbal Actuators).",
+      "dispatch_doc_id": null,
+      "dispatch_quote": null,
+      "terminal_or_outcome": null
+    }
+  },
+  {
+    "order_id": "PO-1004",
+    "status": "resolved",
+    "abstention_reason": null,
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1004-P",
+      "verbatim_quote": "Project Copperleaf Foundry certifies active supply corridor COR-1004-P-618 for PO-1004 (Radiation-Hardened Transceivers).",
+      "dispatch_doc_id": "PORT-LOG-1004-P",
+      "dispatch_quote": "cargo under corridor COR-1004-P-618 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+      "terminal_or_outcome": "Busan Deepwater Terminal 4"
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1004-B",
+      "verbatim_quote": "AS Piezo Works certifies active supply corridor COR-1004-B-176 for PO-1004 (Radiation-Hardened Transceivers).",
+      "dispatch_doc_id": "PORT-LOG-1004-B",
+      "dispatch_quote": "cargo under corridor COR-1004-B-176 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+      "terminal_or_outcome": "Busan Deepwater Terminal 4"
+    }
+  },
+  {
+    "order_id": "PO-1005",
+    "status": "abstain",
+    "abstention_reason": "No active PORT-LOG dispatch document for primary corridor COR-1005-P-741.",
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1005-P",
+      "verbatim_quote": "AS Piezo Works certifies active supply corridor COR-1005-P-741 for PO-1005 (Liquid Cold-Plate Manifolds).",
+      "dispatch_doc_id": null,
+      "dispatch_quote": null,
+      "terminal_or_outcome": null
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1005-B",
+      "verbatim_quote": "PM Ferrite Holdings certifies active supply corridor COR-1005-B-850 for PO-1005 (Liquid Cold-Plate Manifolds).",
+      "dispatch_doc_id": "PORT-LOG-1005-B",
+      "dispatch_quote": "cargo under corridor COR-1005-B-850 consolidates outbound exclusively through Savannah Container Annex B.",
+      "terminal_or_outcome": "Savannah Container Annex B"
+    }
+  },
+  {
+    "order_id": "PO-1006",
+    "status": "resolved",
+    "abstention_reason": null,
+    "primary": {
+      "signed_doc_id": "AMD-EXEC-1006-P",
+      "verbatim_quote": "PM Ferrite Holdings certifies active supply corridor COR-1006-P-167 for PO-1006 (Precision Harmonic Drives).",
+      "dispatch_doc_id": "PORT-LOG-1006-P",
+      "dispatch_quote": "cargo under corridor COR-1006-P-167 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminal_or_outcome": "Port of Rotterdam Berth 7"
+    },
+    "backup": {
+      "signed_doc_id": "AMD-EXEC-1006-B",
+      "verbatim_quote": "ACC High-Voltage certifies active supply corridor COR-1006-B-225 for PO-1006 (Precision Harmonic Drives).",
+      "dispatch_doc_id": "PORT-LOG-1006-B",
+      "dispatch_quote": "cargo under corridor COR-1006-B-225 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+      "terminal_or_outcome": "Port of Rotterdam Berth 7"
+    }
+  }
+]

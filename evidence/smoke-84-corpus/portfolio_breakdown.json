@@ -1,0 +1,13 @@
+{
+  "totalPortfolioUsd": 4500000,
+  "confirmedSharedAllTerminalsUsd": 1890000,
+  "largestSingleTerminalHub": "Port of Rotterdam Berth 7",
+  "largestSingleTerminalUsd": 970000,
+  "confirmedDiversifiedUsd": 1500000,
+  "unresolvedExposureUsd": 1110000,
+  "pctWithoutDemonstratedDiversification": 66.7,
+  "sharedByTerminal": {
+    "Port of Rotterdam Berth 7": 970000,
+    "Busan Deepwater Terminal 4": 920000
+  }
+}

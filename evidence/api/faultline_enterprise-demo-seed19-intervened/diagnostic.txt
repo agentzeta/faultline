@@ -1,0 +1,1 @@
+Complete stop achieved (finish_reason=stop) in 229.01s at reasoning_effort=low, max_tokens=32000. Verified 31/32 orders (100% SHA-256 quote correspondence).

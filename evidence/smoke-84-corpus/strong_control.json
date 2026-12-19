@@ -1,0 +1,53 @@
+{
+  "name": "Strong Deterministic Identifier Control",
+  "methodSummary": "Resolves corporate alias crosswalks, date-ordered executed amendments (ignoring unsigned drafts), corridor IDs, and dispatch logs deterministically.",
+  "exactMatches": 6,
+  "totalOrders": 6,
+  "accuracyPct": 100,
+  "elapsedMs": 1,
+  "notes": "Exact and fast when records follow consistent identifier/template schemas; serves as an honest upper-bound control.",
+  "predictions": {
+    "PO-1001": {
+      "orderId": "PO-1001",
+      "primaryTerminal": "Port of Rotterdam Berth 7",
+      "backupTerminal": "Port of Rotterdam Berth 7",
+      "primarySignedDocId": "AMD-EXEC-1001-P",
+      "backupSignedDocId": "AMD-EXEC-1001-B"
+    },
+    "PO-1002": {
+      "orderId": "PO-1002",
+      "primaryTerminal": "Savannah Container Annex B",
+      "backupTerminal": "Kaohsiung Pier 19",
+      "primarySignedDocId": "AMD-EXEC-1002-P",
+      "backupSignedDocId": "AMD-EXEC-1002-B"
+    },
+    "PO-1003": {
+      "orderId": "PO-1003",
+      "primaryTerminal": "Port of Rotterdam Berth 7",
+      "backupTerminal": null,
+      "primarySignedDocId": "AMD-EXEC-1003-P",
+      "backupSignedDocId": "AMD-EXEC-1003-B"
+    },
+    "PO-1004": {
+      "orderId": "PO-1004",
+      "primaryTerminal": "Busan Deepwater Terminal 4",
+      "backupTerminal": "Busan Deepwater Terminal 4",
+      "primarySignedDocId": "AMD-EXEC-1004-P",
+      "backupSignedDocId": "AMD-EXEC-1004-B"
+    },
+    "PO-1005": {
+      "orderId": "PO-1005",
+      "primaryTerminal": null,
+      "backupTerminal": "Savannah Container Annex B",
+      "primarySignedDocId": "AMD-EXEC-1005-P",
+      "backupSignedDocId": "AMD-EXEC-1005-B"
+    },
+    "PO-1006": {
+      "orderId": "PO-1006",
+      "primaryTerminal": "Port of Rotterdam Berth 7",
+      "backupTerminal": "Port of Rotterdam Berth 7",
+      "primarySignedDocId": "AMD-EXEC-1006-P",
+      "backupSignedDocId": "AMD-EXEC-1006-B"
+    }
+  }
+}

@@ -1,0 +1,1594 @@
+{
+  "corpusDigestSha256": "a252d8eb16b952c6ecb4d8d24eaaf8e1369ce45d98cecae469722dd2ac49c354",
+  "totalOrders": 32,
+  "exactTruthMatches": 31,
+  "accuracyPct": 96.9,
+  "verifiedQuotesCount": 115,
+  "totalQuotedSlots": 115,
+  "verifiedQuotesPct": 100,
+  "demotedUnverifiedCount": 0,
+  "duplicateRejectedCount": 0,
+  "abstainedOrdersCount": 13,
+  "concentratedRiskByHub": {
+    "Busan Deepwater Terminal 4": 4380000,
+    "Port of Rotterdam Berth 7": 4050000
+  },
+  "totalPortfolioUsd": 25770000,
+  "confirmedSharedAllTerminalsUsd": 8430000,
+  "topConcentrationHub": "Busan Deepwater Terminal 4",
+  "topConcentrationUsd": 4380000,
+  "confirmedDiversifiedUsd": 7960000,
+  "unresolvedExposureUsd": 9380000,
+  "pctWithoutDemonstratedDiversification": 69.1,
+  "counterfactualReductionUsd": 4380000,
+  "rows": [
+    {
+      "orderId": "PO-1001",
+      "label": "SiC Inverter Modules (Helios Microelectronics / Vanguard Thermal Systems)",
+      "exposureUsd": 200000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "mismatch",
+      "exactTruthMatch": false,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1001-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1001-P-506.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 248,
+        "spanEnd": 330,
+        "provenanceSha256": "1075499f0fa0281fd424d815337ce3e9f160e33d366dfb763eabdd27bad2e06b"
+      },
+      "backupReceipt": {
+        "docId": "DRAFT-PROP-1001-B",
+        "quote": "Executed change order shifting Vanguard Thermal Systems (VTS Cooling Division) onto active supply corridor COR-DRAFT-1001-B routing via Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 118,
+        "spanEnd": 281,
+        "provenanceSha256": "78b4996f9cd5188bcb564cffc1f040a6561969b356ee1e20713f179f8e3796ea"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1001-P",
+        "quote": "cargo under corridor COR-1001-P-506 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "6b614cbe8a8fd48244f0c23efc681587b0d95bb3af8554bfc63bce30f074c46f"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1002",
+      "label": "Cryogenic Valve Assemblies (Nordic Rotorworks / Caspian Rare Earths)",
+      "exposureUsd": 1500000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1002-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1002-P-687.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "b3bb820413d7ce893d7af0bd8be2cc864439166c78c179a0e63a20221b3b0a95"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1002-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1002-B-577.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 246,
+        "spanEnd": 328,
+        "provenanceSha256": "856520ce69b450a7797980fcef7b43e7b92de1a212774ed8f13bb3e96e33d25f"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1002-P",
+        "quote": "cargo under corridor COR-1002-P-687 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "46b89e710556f60c904bb9900b2593fa5a462bacde8764201239725bb964ab69"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1002-B",
+        "quote": "cargo under corridor COR-1002-B-577 consolidates outbound exclusively through Kaohsiung Pier 19.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 165,
+        "provenanceSha256": "4cd9f611937d05c65aee841a604269b6c5ddbb779f55cd4550240330a9744b89"
+      },
+      "resolvedTerminalPrimary": "Savannah Container Annex B",
+      "resolvedTerminalBackup": "Kaohsiung Pier 19",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1003",
+      "label": "6-Axis Gimbal Actuators (Solstice Optronics / Meridian BioPolymers)",
+      "exposureUsd": 860000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1003-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1003-P-202.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 242,
+        "spanEnd": 324,
+        "provenanceSha256": "7170507de3b5c9a61f1559bed748b03ba1eea9b325a1bed6a2ef27cbc2f8a5bd"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1003-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1003-B-538.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "5996631c7a0953dd6335fe86918c2f91e3c06b41f201f9928fb0b18511e5a4fe"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1003-P",
+        "quote": "cargo under corridor COR-1003-P-202 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "69455cda0d0adac3f82e89f32272a06fa42efc3ce3e24fe770a982db84665eb3"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1004",
+      "label": "Radiation-Hardened Transceivers (veridian Alloys / Aether Sensorics)",
+      "exposureUsd": 920000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1004-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1004-P-618.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 260,
+        "spanEnd": 342,
+        "provenanceSha256": "ffe8802c73849d0b766ac16b5476264f5992c5c298d075b688d255398df022d7"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1004-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1004-B-176.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 248,
+        "spanEnd": 330,
+        "provenanceSha256": "21138b881f9cdf9960c46e60f4b11ac0db842da5ee7c01475cb294431d28321c"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1004-P",
+        "quote": "cargo under corridor COR-1004-P-618 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "5eb96c90fc53299b5dab2e5fb3dd8961c773a49a7ace0e87a27d4394c71973aa"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1004-B",
+        "quote": "cargo under corridor COR-1004-B-176 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "4f3c692c885eb6b78c15f8a6326bd4e6861abedbbd4c8f57f3f5c732001bc53e"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1005",
+      "label": "Liquid Cold-Plate Manifolds (Aether Sensorics / Pacific Magnetics)",
+      "exposureUsd": 250000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1005-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1005-P-741.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "842c9faf9379989b88204e016273e3fa8059151addda7a25cdcd98ebd68f76fb"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1005-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1005-B-850.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 249,
+        "spanEnd": 331,
+        "provenanceSha256": "ca162dd0360488808010414b126ac7859e6f7466afeb4272b4562da3c6e792a1"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1005-B",
+        "quote": "cargo under corridor COR-1005-B-850 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "5c114ab421570058a52f6f7db1abb17d545a157bb3fa7afdc565d727b14f022b"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1006",
+      "label": "Precision Harmonic Drives (Pacific Magnetics / Atlas Capacitor Co.)",
+      "exposureUsd": 770000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1006-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1006-P-167.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "e89984a7873bf005b75e8467b79c9657d1eb6fe3ec2a3789b22baed77f34fd0a"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1006-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1006-B-225.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "06d6969184c811d663c4947bbf2d2ac291474ec2674f7ff65da055ac3836791b"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1006-P",
+        "quote": "cargo under corridor COR-1006-P-167 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "2c9dbc0d16c209cf24526e4e4fbe5530f0222375edf873b99752c34925150de7"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1006-B",
+        "quote": "cargo under corridor COR-1006-B-225 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "ec69c96f3ad0c7f764a395757b17d05c727642f51728042b60ba0b8c2e1131cd"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1007",
+      "label": "High-Density LFP Busbars (Helios Microelectronics / Vanguard Thermal Systems)",
+      "exposureUsd": 970000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1007-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1007-P-247.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 252,
+        "spanEnd": 334,
+        "provenanceSha256": "a920e21c928ec79121f5bb5b44535e85c87173cbf1e0c1ec92df22ee8f74b9e5"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1007-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1007-B-892.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "393f9f46e27bb0a064bb78a6c68c13cfe2f7a7b4348b205176944986ce804e29"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1007-P",
+        "quote": "cargo under corridor COR-1007-P-247 consolidates outbound exclusively through Hamburg Elbe Hub 2.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 166,
+        "provenanceSha256": "fce42dcd18546673a6dfe3b96438005b513beefae25e03c4b4a3691f109c96bc"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1007-B",
+        "quote": "cargo under corridor COR-1007-B-892 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "17a03209b5dacd41ad2fe5045873327c95a305432614e9e71b0ad3d99f12cbbb"
+      },
+      "resolvedTerminalPrimary": "Hamburg Elbe Hub 2",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1008",
+      "label": "Optical Interconnect Harnesses (Nordic Rotorworks / Kestrel Avionics)",
+      "exposureUsd": 490000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1008-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1008-P-947.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "400f9cc744d98c1abc053edc78002019174d109d2ec38e0c168766e89c4617a2"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1008-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1008-B-526.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "9680fcb3e12f97cc18ecd2e041bf07962e51898aa81674d83f7313507074c063"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1008-P",
+        "quote": "cargo under corridor COR-1008-P-947 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "e4afd5e12bb6789d1ec0388c8cadb36654609f66a8e6dae9aee4141829f98d65"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1009",
+      "label": "SiC Inverter Modules (Solstice Optronics / Kestrel Avionics)",
+      "exposureUsd": 330000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1009-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1009-P-925.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 239,
+        "spanEnd": 321,
+        "provenanceSha256": "aaa1cf373000625ae526c13e46db6003b8fcfd5e6fb8985ba9fde447b1210cf4"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1009-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1009-B-877.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 241,
+        "spanEnd": 323,
+        "provenanceSha256": "6f15576b56136d8128074598d98c33a1e28d10d498b31e447c2364072db29116"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1009-P",
+        "quote": "cargo under corridor COR-1009-P-925 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "4af3eba725769250e1a3136b2d47835b589b8c94f3d92d65acf4485ae2e14f04"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1009-B",
+        "quote": "cargo under corridor COR-1009-B-877 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "e1d199cbbd43eee4384700df3ba6a4f4dae193c206d38ba071c456acb70de0ec"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1010",
+      "label": "Cryogenic Valve Assemblies (veridian Alloys / Meridian BioPolymers)",
+      "exposureUsd": 120000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1010-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1010-P-939.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 255,
+        "spanEnd": 337,
+        "provenanceSha256": "b34fe5b8e28a7cf57a1122e0cd0b0c4c9c22b875c12068496cba9188fc02c14d"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1010-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1010-B-943.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 250,
+        "spanEnd": 332,
+        "provenanceSha256": "87ef408dfa8a4cec42f7ed80d2df99d77652edf603f68160ffbccf754bbc611c"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1010-B",
+        "quote": "cargo under corridor COR-1010-B-943 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "4431e4febbf3452bbf073b24ca313c02d53bb4d4d83ed8a2e080fa546347c618"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1011",
+      "label": "6-Axis Gimbal Actuators (Aether Sensorics / Pacific Magnetics)",
+      "exposureUsd": 810000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1011-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1011-P-277.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 240,
+        "spanEnd": 322,
+        "provenanceSha256": "3df3bf6c19b1d3ae708c045d478295773c62fa5cc9221cffc3b8e56981695fd3"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1011-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1011-B-362.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 245,
+        "spanEnd": 327,
+        "provenanceSha256": "b0b59176e94f84fa30c5e7e3389e0cbc250bbc933d775c5e12baa6b8e274c1fc"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1011-P",
+        "quote": "cargo under corridor COR-1011-P-277 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "8547365dfaf5e18e5cd27029045743bd06570c1690fde50d3d2e6601a3bc9ce7"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1011-B",
+        "quote": "cargo under corridor COR-1011-B-362 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "a509cb3841664a4bc3632f295261468637a4d21629f72d0e2e8f708fbe1d4b67"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1012",
+      "label": "Radiation-Hardened Transceivers (Pacific Magnetics / Atlas Capacitor Co.)",
+      "exposureUsd": 1300000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1012-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1012-P-439.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 253,
+        "spanEnd": 335,
+        "provenanceSha256": "db7a90871522f5c82ac227a92a7f815ed17bba855e278003aa83be6cf7323ddf"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1012-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1012-B-558.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 250,
+        "spanEnd": 332,
+        "provenanceSha256": "37ff8b3d635663187bbbab90d6441285e70579b8831fcc4184e3db2212e03de2"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1012-P",
+        "quote": "cargo under corridor COR-1012-P-439 consolidates outbound exclusively through Kaohsiung Pier 19.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 165,
+        "provenanceSha256": "f21680433621c1d9b66d1f67b7527b26c55db35744710a32b8d5f64b45952f2c"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1012-B",
+        "quote": "cargo under corridor COR-1012-B-558 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "fd7389caa75802069d6af9973f8b5f51bd1f702063dc290680f8ab93be8305d8"
+      },
+      "resolvedTerminalPrimary": "Kaohsiung Pier 19",
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1013",
+      "label": "Liquid Cold-Plate Manifolds (Helios Microelectronics / Caspian Rare Earths)",
+      "exposureUsd": 850000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1013-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1013-P-551.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 255,
+        "spanEnd": 337,
+        "provenanceSha256": "04a2f6a8827e34b732d257a5ca0b51165893db3a51e6a1ce5eb82838097d0d47"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1013-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1013-B-301.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "9ecf303294576485994d616ed86aa5a8034f503872e9f1b55fd94a308e0a93d6"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1013-P",
+        "quote": "cargo under corridor COR-1013-P-551 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "1a636fe205f9cdf3eb425b292ddde8d420e61db845fa598458fe08d8c24ca99e"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1014",
+      "label": "Precision Harmonic Drives (Nordic Rotorworks / Kestrel Avionics)",
+      "exposureUsd": 260000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1014-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1014-P-645.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 246,
+        "spanEnd": 328,
+        "provenanceSha256": "01750f730cb453133cd63e683dc9e00c76003d0e5efcad6b5d9afa8528f340bd"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1014-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1014-B-790.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 246,
+        "spanEnd": 328,
+        "provenanceSha256": "d7cac77f61255ab3fffd43af2a73dc96789135bf1818cfebf8f123b3f4045950"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1014-P",
+        "quote": "cargo under corridor COR-1014-P-645 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "2d94f754175c4101c1d14fe91517540d502ce426fb50bf768826726a21ead4f5"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1014-B",
+        "quote": "cargo under corridor COR-1014-B-790 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "23d4fabe79b49e525b56e6992814c91f1df90743d853d3b48f365e4e3bc9a6c1"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1015",
+      "label": "High-Density LFP Busbars (Solstice Optronics / Kestrel Avionics)",
+      "exposureUsd": 1360000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1015-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1015-P-393.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 243,
+        "spanEnd": 325,
+        "provenanceSha256": "3f33577f7ce684780b9db4e6a2c8660b028d3a0617735c96f2baf840a5804399"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1015-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1015-B-522.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 245,
+        "spanEnd": 327,
+        "provenanceSha256": "c02fe9e30414c388fc60ddad9b29a98d17fe900ffe4ed86d80554b29adaa6283"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1015-B",
+        "quote": "cargo under corridor COR-1015-B-522 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "8c49f6a2bbcda90731d66993cea86c9b5467d2edc854ed03d67c9f7f697c60bf"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1016",
+      "label": "Optical Interconnect Harnesses (veridian Alloys / Aether Sensorics)",
+      "exposureUsd": 320000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1016-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1016-P-828.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 259,
+        "spanEnd": 341,
+        "provenanceSha256": "9dea0d2b6b05ad3cfc3860ec7450860fc05cd53a106dd0f38de932ded51c6773"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1016-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1016-B-266.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "c3ce3258ed8e54c9d8b1d55f610e25f3e9e539f8c4676ccf77d2c88db64f888d"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1016-P",
+        "quote": "cargo under corridor COR-1016-P-828 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "9801b2457a44ad1f736d4dc5ca50b9750023a706be64c600d3d1f1a4969d8dd9"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1016-B",
+        "quote": "cargo under corridor COR-1016-B-266 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "787ab0294010e157f301488b5e9b0dc6b562c463d68967c0bf8594f1244c22f8"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1017",
+      "label": "SiC Inverter Modules (Aether Sensorics / Tamarack Hydraulics)",
+      "exposureUsd": 910000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1017-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1017-P-127.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 237,
+        "spanEnd": 319,
+        "provenanceSha256": "0084a9326f757c2e19a7a8e6af7fbd398bd8fe4224ce22aa0e6fa7137375759e"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1017-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1017-B-365.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 237,
+        "spanEnd": 319,
+        "provenanceSha256": "e36d68be16a31114c17f8731d01ffb68e999b19e444663be70950fd740b832a2"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1017-P",
+        "quote": "cargo under corridor COR-1017-P-127 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "b87f245e18d44eb8ebfcf41d5e42a08adb7d926c20cb4e3aa2dfdf29b2125059"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1017-B",
+        "quote": "cargo under corridor COR-1017-B-365 consolidates outbound exclusively through Hamburg Elbe Hub 2.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 166,
+        "provenanceSha256": "46b8c15f413547e482f292e9716d504a718e3ee8bbfaf3b1483d184a375375eb"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Hamburg Elbe Hub 2",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1018",
+      "label": "Cryogenic Valve Assemblies (Pacific Magnetics / Vanguard Thermal Systems)",
+      "exposureUsd": 1020000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1018-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1018-P-204.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 248,
+        "spanEnd": 330,
+        "provenanceSha256": "47ee2e224463425811ba313edce980f10580905484d13bbb1c5a93d609fc61bf"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1018-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1018-B-645.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 249,
+        "spanEnd": 331,
+        "provenanceSha256": "201754d4db1c7d352c616b7ee0bcccc1f52e32d7200f73c65df9a7df6ecdf441"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1018-P",
+        "quote": "cargo under corridor COR-1018-P-204 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "92da82bdf1773a8c6d345b8d14d2d45d05fa4330dca7eef820a9a6f5265b81b4"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1019",
+      "label": "6-Axis Gimbal Actuators (Helios Microelectronics / Nordic Rotorworks)",
+      "exposureUsd": 1020000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1019-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1019-P-628.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "c721c017a5d0afec2ed1786c95f694525dd4b44cdd7d8e15008b44b4d9a7709f"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1019-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1019-B-334.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "3008c44b6e2589211061f88b92f0bbda343f29c8859f3d4f0ab65afb85766277"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1019-P",
+        "quote": "cargo under corridor COR-1019-P-628 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "d6a1b7acd3a0d481b47693d7ca2d0a02de1db212f42cd4387663c478b2e57fbd"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1019-B",
+        "quote": "cargo under corridor COR-1019-B-334 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "a93fb8463e6e3fa87706481acd86b57ec4b6b3b4bfe03720f522f063a3d23276"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1020",
+      "label": "Radiation-Hardened Transceivers (Nordic Rotorworks / Caspian Rare Earths)",
+      "exposureUsd": 270000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1020-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1020-P-851.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 252,
+        "spanEnd": 334,
+        "provenanceSha256": "f89d6b0efe0fd2906f63e4710e8f3ebe063def6fda2d3034ed338834d343a087"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1020-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1020-B-938.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "6c503d1db8985630ef56aa15b2a6a40ed65e34e0272539079f421fa319ad659e"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1020-B",
+        "quote": "cargo under corridor COR-1020-B-938 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "323c355ff9bffc42ee7bb90daf8fb13bdc5bfc8ff70dac6ab9bebb90d8eb6fc9"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1021",
+      "label": "Liquid Cold-Plate Manifolds (Solstice Optronics / Meridian BioPolymers)",
+      "exposureUsd": 740000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1021-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1021-P-238.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 246,
+        "spanEnd": 328,
+        "provenanceSha256": "b5b05fa67aeb5c9e95bd6c4f1d1d84d40992c79867005c7aaf800d2dadd88201"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1021-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1021-B-450.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "0a0a4ff672206e3c492372ec14456cb2ed0f2c1fa7a4594507be6d8429251ac9"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1021-P",
+        "quote": "cargo under corridor COR-1021-P-238 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "558586777f3fd4710eec42106ef88371fd06806c816bc1e992154461951f11c0"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1021-B",
+        "quote": "cargo under corridor COR-1021-B-450 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "3b81ab73624315f2652adf2b51814de7f64d4a19354b32edfead3f83700211a2"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1022",
+      "label": "Precision Harmonic Drives (veridian Alloys / Aether Sensorics)",
+      "exposureUsd": 890000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1022-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1022-P-182.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 254,
+        "spanEnd": 336,
+        "provenanceSha256": "c2f7b4f647eb28b7666c8527a6884d9c48659b924e2a32ab1f0493f4c016ce94"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1022-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1022-B-124.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 242,
+        "spanEnd": 324,
+        "provenanceSha256": "d7c85231d89f83db201383aeff6e34ec41224ac887ce83c4e812254d6aeb7c4a"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1022-P",
+        "quote": "cargo under corridor COR-1022-P-182 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "db0312bd1fbfc33f40066b7dcc3983879c819fef986711387ce4f008fc6059de"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1022-B",
+        "quote": "cargo under corridor COR-1022-B-124 consolidates outbound exclusively through Kaohsiung Pier 19.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 165,
+        "provenanceSha256": "7ae481ca38a813db493729078e7c575a40696b96ebec2421e9dd163f9ccf6c0a"
+      },
+      "resolvedTerminalPrimary": "Savannah Container Annex B",
+      "resolvedTerminalBackup": "Kaohsiung Pier 19",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1023",
+      "label": "High-Density LFP Busbars (Aether Sensorics / Atlas Capacitor Co.)",
+      "exposureUsd": 1350000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1023-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1023-P-495.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 241,
+        "spanEnd": 323,
+        "provenanceSha256": "aedb912b68dd47f8b6dcc30e46bae11d3d8e0fc5fd51f0a6da20ac97479d623a"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1023-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1023-B-572.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 243,
+        "spanEnd": 325,
+        "provenanceSha256": "74a2297d450cb31a023b60c273b758bbb163a49d852883883fb69028c41cae94"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1023-P",
+        "quote": "cargo under corridor COR-1023-P-495 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "da15788af16224dc4dc47cd7bd3b25f6530b3dac359928249021f40a33df0ac4"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1024",
+      "label": "Optical Interconnect Harnesses (Pacific Magnetics / Atlas Capacitor Co.)",
+      "exposureUsd": 990000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1024-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1024-P-877.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 252,
+        "spanEnd": 334,
+        "provenanceSha256": "eeb8fbfa00cf03028649fb3e193319cf345a829420faa762e1fc0d2726ba92d3"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1024-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1024-B-124.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 249,
+        "spanEnd": 331,
+        "provenanceSha256": "a55c0ef286cfd303e211df56975efb2f34f15398ef3ca14690eb164ae2d19145"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1024-P",
+        "quote": "cargo under corridor COR-1024-P-877 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "343084b50929ef9af2f7d054a4b4c5845a61142b2e74c8d9b8e9d52a7bf999ef"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1024-B",
+        "quote": "cargo under corridor COR-1024-B-124 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "094f6d94812959a0a0b612b02c63d7ff644a3d754eafe58397a178413d695543"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1025",
+      "label": "SiC Inverter Modules (Helios Microelectronics / Nordic Rotorworks)",
+      "exposureUsd": 930000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1025-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1025-P-652.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 248,
+        "spanEnd": 330,
+        "provenanceSha256": "0a28437bf704bc36361c1a4e215321eb20b6249884a71656c1afa0cecae2b730"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1025-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1025-B-589.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 241,
+        "spanEnd": 323,
+        "provenanceSha256": "14c9c83dd7dd570aeaa34bfb77c0d91739081600a5e257a1c38c3ed46bf328e1"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1025-B",
+        "quote": "cargo under corridor COR-1025-B-589 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "343b418083e8ccc2ef61caa2916091f6ddfe39e947311608ed9fafe564ee2381"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1026",
+      "label": "Cryogenic Valve Assemblies (Nordic Rotorworks / Kestrel Avionics)",
+      "exposureUsd": 1210000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1026-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1026-P-863.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "46e0d5607972fd09730b90975a98618e945fcc7f671046b000b34c62024bf566"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1026-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1026-B-212.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "0c298be35aa432dd92bde0f61b5474792c84634daa9f171c732a7de2a1989106"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1026-P",
+        "quote": "cargo under corridor COR-1026-P-863 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "28960458a33c8cae2c4cc2ef1bbd6f767075f5b22ce55b61448fce83a3bc7ebb"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1026-B",
+        "quote": "cargo under corridor COR-1026-B-212 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "2147d2a69df3f590a03d33d4368539955a41f39afcac79e002a8f648b1559356"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1027",
+      "label": "6-Axis Gimbal Actuators (Solstice Optronics / Meridian BioPolymers)",
+      "exposureUsd": 1300000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1027-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1027-P-811.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 242,
+        "spanEnd": 324,
+        "provenanceSha256": "a3360438c100de4175ae2ee572f8ca34e59b00f18c11ee8783da764be5764a52"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1027-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1027-B-636.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "14d34ff6547027937623ea815f625bf5dbd6136d247668be752bb2b1791f57df"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1027-P",
+        "quote": "cargo under corridor COR-1027-P-811 consolidates outbound exclusively through Hamburg Elbe Hub 2.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 166,
+        "provenanceSha256": "afaa7cf84fb979e4d55f198fc71326e40b48fd3bc4a16473544f0344275e242d"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1027-B",
+        "quote": "cargo under corridor COR-1027-B-636 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "8eeb9f001f0c6c2794bdd2edb60fb565300d1531884527f38cd6bf7844217bb0"
+      },
+      "resolvedTerminalPrimary": "Hamburg Elbe Hub 2",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1028",
+      "label": "Radiation-Hardened Transceivers (veridian Alloys / Tamarack Hydraulics)",
+      "exposureUsd": 230000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1028-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1028-P-462.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 260,
+        "spanEnd": 342,
+        "provenanceSha256": "fd7f34023d58631bbae54a547204c72405c6fafb73586049b38b7d534ee198a0"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1028-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1028-B-849.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 248,
+        "spanEnd": 330,
+        "provenanceSha256": "cb609978016e5976c48c120e01dd39ea69482420f3c1dd5dcbd5752b96f6a32b"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1028-P",
+        "quote": "cargo under corridor COR-1028-P-462 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "e5461f306c8d17c6c726ef1da3b5239873a246efa6ccff7f5c210a9b3833c235"
+      },
+      "backupDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": null,
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1029",
+      "label": "Liquid Cold-Plate Manifolds (Aether Sensorics / Tamarack Hydraulics)",
+      "exposureUsd": 860000,
+      "truthState": "Busan Deepwater Terminal 4",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1029-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1029-P-282.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "4ea838de0e301b2988afce4b8eb4049fc59894596aa7899a271d67a16726c3d0"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1029-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1029-B-809.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "cb8eed59f0cc6e5a7b6d3b31701813479cca438d01a2855b04c329f1fa92f061"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1029-P",
+        "quote": "cargo under corridor COR-1029-P-282 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "bd10b682efc9214495ce5dd0f0fc44e7d3a2fa0bb891f9d22ca8df3ed0eb44bb"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1029-B",
+        "quote": "cargo under corridor COR-1029-B-809 consolidates outbound exclusively through Busan Deepwater Terminal 4.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "78e14e3aa3c86c478c4148df6ffa04342397e44ea31d6559f279370cebabfa38"
+      },
+      "resolvedTerminalPrimary": "Busan Deepwater Terminal 4",
+      "resolvedTerminalBackup": "Busan Deepwater Terminal 4",
+      "concentrationHub": "Busan Deepwater Terminal 4",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1030",
+      "label": "Precision Harmonic Drives (Pacific Magnetics / Atlas Capacitor Co.)",
+      "exposureUsd": 1450000,
+      "truthState": "abstain_incomplete",
+      "savantStatus": "verified_abstain",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1030-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1030-P-957.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 247,
+        "spanEnd": 329,
+        "provenanceSha256": "30416468851d1e8b2e8e7f1fc3cf7c76344b1f86ba572c2bedb835e4162bd2dd"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1030-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1030-B-286.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "5680aab4c19d258654cbc2ce90cf064fbecfac06635994acc207c7e71ae50356"
+      },
+      "primaryDispatchReceipt": {
+        "docId": null,
+        "quote": null,
+        "correspondenceStatus": "abstained",
+        "supportStatus": "not_evaluated",
+        "spanStart": null,
+        "spanEnd": null,
+        "provenanceSha256": null
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1030-B",
+        "quote": "cargo under corridor COR-1030-B-286 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "82d619f56aa9d4f7c21715327286abbb021be77a254d5f6d49ce136abfc6efd9"
+      },
+      "resolvedTerminalPrimary": null,
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1031",
+      "label": "High-Density LFP Busbars (Helios Microelectronics / Caspian Rare Earths)",
+      "exposureUsd": 200000,
+      "truthState": "Port of Rotterdam Berth 7",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1031-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1031-P-746.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 252,
+        "spanEnd": 334,
+        "provenanceSha256": "756de94b6b76a8a918d10d956c1bd859d84504e0f8c0e1aeefe509d29761adbd"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1031-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1031-B-527.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 244,
+        "spanEnd": 326,
+        "provenanceSha256": "4c1ca0bb4be10ffabce0f97610d413efc4d460b6f005a192bf95e79c7e0a929b"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1031-P",
+        "quote": "cargo under corridor COR-1031-P-746 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "7f30f54abfc3ba6528fe60f21823ecf9207deda765f883b9982f8f3fd65fb360"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1031-B",
+        "quote": "cargo under corridor COR-1031-B-527 consolidates outbound exclusively through Port of Rotterdam Berth 7.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 173,
+        "provenanceSha256": "eca368104c5f46c77c5e619588ddf4686886b7010659793f79491042c0d64002"
+      },
+      "resolvedTerminalPrimary": "Port of Rotterdam Berth 7",
+      "resolvedTerminalBackup": "Port of Rotterdam Berth 7",
+      "concentrationHub": "Port of Rotterdam Berth 7",
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    },
+    {
+      "orderId": "PO-1032",
+      "label": "Optical Interconnect Harnesses (Nordic Rotorworks / Kestrel Avionics)",
+      "exposureUsd": 1090000,
+      "truthState": "diverse_resilient",
+      "savantStatus": "verified_match",
+      "exactTruthMatch": true,
+      "primaryReceipt": {
+        "docId": "AMD-EXEC-1032-P",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1032-P-564.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "da815d4252196ee0683237918e09f31e7b8c2419d29dfd25f4db6edfb14128d4"
+      },
+      "backupReceipt": {
+        "docId": "AMD-EXEC-1032-B",
+        "quote": "Operations must verify port dispatch confirmation against corridor COR-1032-B-592.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 251,
+        "spanEnd": 333,
+        "provenanceSha256": "c3774179c1a74cf6f7fdf1d846f6f89930eb5e238c233ba3647c76a1473bda70"
+      },
+      "primaryDispatchReceipt": {
+        "docId": "PORT-LOG-1032-P",
+        "quote": "cargo under corridor COR-1032-P-564 consolidates outbound exclusively through Kaohsiung Pier 19.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 165,
+        "provenanceSha256": "d71a1d447d91b963ad2fce2b4faac2efc7e2f2d8183a68ee3d4b5c97fd8810c1"
+      },
+      "backupDispatchReceipt": {
+        "docId": "PORT-LOG-1032-B",
+        "quote": "cargo under corridor COR-1032-B-592 consolidates outbound exclusively through Savannah Container Annex B.",
+        "correspondenceStatus": "matched",
+        "supportStatus": "not_evaluated",
+        "spanStart": 69,
+        "spanEnd": 174,
+        "provenanceSha256": "502c86776b4e29322fb458130880e6b72ddeaca72fa90174be6a8a208c285bec"
+      },
+      "resolvedTerminalPrimary": "Kaohsiung Pier 19",
+      "resolvedTerminalBackup": "Savannah Container Annex B",
+      "concentrationHub": null,
+      "abstentionReason": null,
+      "samplePredicatePassed": null
+    }
+  ]
+}

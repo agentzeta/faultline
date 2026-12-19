@@ -1,0 +1,28 @@
+{
+  "interventionMeta": {
+    "modifiedDocId": "DRAFT-PROP-1001-B",
+    "targetOrderId": "PO-1001",
+    "originalTargetBackupTerminal": "Port of Rotterdam Berth 7",
+    "expectedNewBackupTerminal": "Savannah Container Annex B",
+    "originalTargetState": "Port of Rotterdam Berth 7",
+    "expectedNewTargetState": "diverse_resilient",
+    "documentsModifiedCount": 1,
+    "totalDocumentsCount": 469
+  },
+  "pairedComparison": {
+    "targetOrderId": "PO-1001",
+    "modifiedDocId": "DRAFT-PROP-1001-B",
+    "documentsModifiedCount": 1,
+    "totalDocumentsCount": 469,
+    "savantTargetUpdated": false,
+    "savantUnrelatedTotal": 31,
+    "savantUnrelatedRegressions": 0,
+    "savantRegressionOrderIds": [],
+    "savantSharedDeltaUsd": -200000,
+    "savantDiversifiedDeltaUsd": 0,
+    "strongControlTargetUpdated": true,
+    "strongControlUnrelatedRegressions": 0,
+    "ragTargetUpdated": false,
+    "ragUnrelatedRegressions": 0
+  }
+}
