@@ -14,15 +14,6 @@ Open the downloaded HTML in a browser. Use the arrow keys for seven screens. Scr
 
 | Explore | What you can check |
 
-Downloads & Live App Routes (embedded links):
-Open Faultline Enterprise Workbench · Open Interactive HTML Replay · Open 200k-Token Playground Report
-Download Hackathon Workbench & 3-Track Walkthrough (Faultline_Hackathon_Demo.mp4, 129.08s · 4.3 MB · Recommended Primary Demo) — Two-voice (Zephyr + Puck) walkthrough covering clean reset, low/32000 fix for finish_reason=length, all 3 experimental tracks, $8.63M/$17.81M portfolio concentration, single-doc edit DRAFT-PROP-1001-B, provenance inspection on PO-1001/PO-1003, usage.json, archive search, and ZIP export.
-Download FAULT Animated Pitch (Faultline_Prize_Demo.mp4, 117.39s · 6.4 MB · Companion Video) — Two-voice kinetic pitch starring the FAULT sentinel.
-Download Complete Submission Kit ZIP (faultline-submission-kit.zip, 13.3 MB) — Includes drop-in README.md, Faultline_Submission.md, DEPLOY_AND_PUSH.md, both .mp4 videos, both .html replays, and Faultline_Brief.pdf.
-Download Clean Workbench Source ZIP (/api/export/source-zip) — Pure application source code without media/secret bloat.
-
-
-
 |---|---|
 | [Original 54-second video](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Demo.mp4) · [Narration text](media/Narration.txt) · [Timed script](media/Faultline.srt) | Both video cuts are silent. The timed script follows the nine scenes. |
 | [Playground report](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Playground.html) | Download and open the separate 7,457-record evaluation. |
