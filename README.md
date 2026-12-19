@@ -61,16 +61,6 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 ---
 
-## Verify Without an API Key
-
-### Option A · Verify Recorded Evidence Scripts (Node + Python)
-
-```sh
-node replay.mjs
-node span.mjs
-cd python && python3 -m unittest -q && python3 reproduce.py
-
-
 | Artifacts | What They Show |
 |---|---|
 | **[Watch the Hackathon Walkthrough (`Faultline_Hackathon_Demo.mp4`)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Hackathon_Demo.mp4)** | **2m 09s two-voice live screencast walkthrough:** Clean Workbench reset, running Seed-19 (`low` effort / `32,000` max tokens), parallel 3-Track experiments (Terminal + 200,568-token Playground + Workbench API), Portfolio `$8.63M` shared / `$17.81M` review queue, single-document intervention (`DRAFT-PROP-1001-B` + `13` status-inconsistent orders caught), `usage.json` telemetry, Archive Explorer, and ZIP export |
@@ -80,6 +70,11 @@ cd python && python3 -m unittest -q && python3 reproduce.py
 | **[Read the 10-Page Executive Deck (`Faultline_Brief.pdf`)](media/Faultline_Brief.pdf)** | Visual summary of single-pass architecture, `$25.77M` portfolio breakdown, and deployment stopping rules |
 | **[Explore the Standalone Workbench Repo](https://github.com/agentzeta/faultline-enterprise)** · **[Download Kit ZIP](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip)** | Full React + Express + SHA-256 epistemic verifier console; includes **Reset Runs** and 1-click **Load Recorded Seed-19 Replay** (no `SUBQ_API_KEY` required to inspect) |
 
+docs/screenshots/agent-fault-overview.png
+
+docs/screenshots/faultline-workbench.png
+
+docs/screenshots/ask-fault-chat.png
 
 ![How two routes converge and how a single edited document changes the evidence](docs/workflow.svg)
 
@@ -131,11 +126,13 @@ The template-specific parser also matched 32/32 on the original archive. Use tha
 
 From the repository root (Node 22/24+ and Python 3.11+):
 
-    node replay.mjs
-    node span.mjs
-    cd python && python3 -m unittest -q && python3 reproduce.py
+### Option A · Verify Recorded Evidence Scripts (Node + Python)
 
-
+```sh
+node replay.mjs
+node span.mjs
+cd python && python3 -m unittest -q && python3 reproduce.py
+```
 
 Built with AI assistance for the SubQ Contextmaxxing competition. This is an experimental decision-support benchmark. It has no authority to approve shipments. Keep the API server local and all credentials outside Git.
 
