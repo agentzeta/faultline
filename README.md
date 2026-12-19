@@ -70,11 +70,17 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 | **[Read the 10-Page Executive Deck (`Faultline_Brief.pdf`)](media/Faultline_Brief.pdf)** | Visual summary of single-pass architecture, `$25.77M` portfolio breakdown, and deployment stopping rules |
 | **[Explore the Standalone Workbench Repo](https://github.com/agentzeta/faultline-enterprise)** · **[Download Kit ZIP](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip)** | Full React + Express + SHA-256 epistemic verifier console; includes **Reset Runs** and 1-click **Load Recorded Seed-19 Replay** (no `SUBQ_API_KEY` required to inspect) |
 
-docs/screenshots/agent-fault-overview.png
 
-docs/screenshots/faultline-workbench.png
+## App Preview Screenshots
 
-docs/screenshots/ask-fault-chat.png
+Upload PNG screenshots from the app into `docs/screenshots/` and uncomment the lines below:
+
+<!--
+![Agent FAULT Architectural Overview & Infographics](docs/screenshots/agent-fault-overview.png)
+![Faultline Workbench with Reset Runs & Seed-19 Replay](docs/screenshots/faultline-workbench.png)
+![Ask FAULT Advisor Chat](docs/screenshots/ask-fault-chat.png)
+-->
+
 
 ![How two routes converge and how a single edited document changes the evidence](docs/workflow.svg)
 
@@ -120,6 +126,21 @@ The template-specific parser also matched 32/32 on the original archive. Use tha
 | [replay.mjs](replay.mjs) and [span.mjs](span.mjs) | Independent text, status and locality checks against recorded evidence |
 
 
+## Deployment Targets (Which Branch to Deploy)
+
+Target	Branch	Build Command	What Works Live
+## GitHub Pages (agentzeta.github.io/faultline)	main	GITHUB_PAGES=true npm run build (publish dist/)	Architectural Agent FAULT landing page, infographics, embedded MP4s/PDFs, Reset Runs, and offline client-side Load Recorded Seed-19 Replay
+## Vercel / Full-Stack Node	main (or agent-fault-app)	npm run build (start: node server.ts)	Everything above plus live POST /api/savant/run (requires SUBQ_API_KEY) and live Ask FAULT advisor chat POST /api/fault-chat (requires GEMINI_API_KEY)
+
+
+
+
+
+
+
+
+
+
 ---
 
 ## Verify Everything Locally Without an API Key
@@ -133,6 +154,19 @@ node replay.mjs
 node span.mjs
 cd python && python3 -m unittest -q && python3 reproduce.py
 ```
+### Option B · Run the Full App Locally
+```Sh
+npm install
+cp .env.example .env      # Optional: add SUBQ_API_KEY and/or GEMINI_API_KEY
+npm test                  # Runs unit & Seed-19 replay verification tests
+npm run dev               # Starts app at http://localhost:3000
+Click Workbench → Reset Runs for a clean zero-run state, then click Load Recorded Seed-19 Replay to score verbatim recorded SubQ Savant 1.4 outputs locally with no API key.
+Built for the SubQ Contextmaxxing competition. Synthetic benchmark scenario; not intended for live procurement approval.
+```
+
+
+
+
 
 Built with AI assistance for the SubQ Contextmaxxing competition. This is an experimental decision-support benchmark. It has no authority to approve shipments. Keep the API server local and all credentials outside Git.
 
