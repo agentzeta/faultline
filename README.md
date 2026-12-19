@@ -13,6 +13,8 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
 
+Animated Voice Demo of Workbench : 
+
 Workbench APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
 
@@ -77,35 +79,6 @@ cd python && python3 -m unittest -q && python3 reproduce.py
 ![How two routes converge and how a single edited document changes the evidence](docs/workflow.svg)
 
 
----
-
-## Three Parallel Experimental Tracks
-
-| Track | Environment & Scale | Prompt / Reasoning Config | Primary Measured Outcome | Core Scientific Insight |
-|---|---|---|---|---|
-| **1 · Terminal CLI Harness** ([`python`](python)) | Synthetic M&A alias chains with **opaque entity IDs**, Python verifier | Hardened JSON-array system prompt | Audited `PredicateError` failures when citations drifted | Opaque IDs block keyword shortcuts; verbatim last-line quoting exposes hallucinated hops immediately |
-| **2 · SubQ Playground** ([`evidence/playground`](evidence/playground) · [HTML Report](https://htmlpreview.github.io/?https://github.com/agentzeta/faultline/blob/main/media/Faultline_Playground.html)) | **7,457 records · 200,568 input tokens** | Single request · **354.6s** | **17/20** orders matched · **107/107** checked quotes exact | **True quote ≠ valid evidence:** for `P729313`, Savant cited a real June notice (`Bay 268401`) superseded in July (`Bay 908992`) with no current dispatch |
-| **3 · Workbench API & Counterfactual** ([Standalone Repo](https://github.com/agentzeta/faultline-enterprise) · [`evidence/api`](evidence/api)) | **469 shuffled docs · 32 orders** (`58,657` prompt tokens, Seed 19) + 1-doc edit (`DRAFT-PROP-1001-B`) | `reasoning_effort="low"`, `max_tokens=32000` (after `high` hit `finish_reason=length` -> fail-closed `No Score`) | **32/32** endpoints & **116/116** quotes baseline (147.19s / 139.55s); **31/32** endpoints, **115/115** quotes, **0/31** regressions, **19/32** strict post-edit | **Epistemic Status Overconfidence:** editing 1 provisional notice caused **13 incomplete orders** (blank terminal) to still be labeled `status: "resolved"` — caught only by adding strict verifier status consistency |
-
----
-
-## Verify Everything Locally Without an API Key
-
-From the repository root (Node 22/24+ and Python 3.11+):
-
-    node replay.mjs
-    node span.mjs
-    cd python && python3 -m unittest -q && python3 reproduce.py
-
-
-<img width="1258" height="789" alt="Screenshot 2026-12-19 at 05 07 28" src="https://github.com/user-attachments/assets/2c1d80ec-0370-47ab-9779-b999044b3a81" />
-
-
-<img width="1232" height="822" alt="Screenshot 2026-12-19 at 05 08 02" src="https://github.com/user-attachments/assets/d0780a77-283b-4a00-bc3b-d5c2525c935d" />
-
-<img width="1251" height="800" alt="Screenshot 2026-12-19 at 05 08 34" src="https://github.com/user-attachments/assets/aadf5334-a723-4ea7-97cb-6fe202587a85" />
-
-
 ## Watch the experiment
 
 [![Watch the 54-second Faultline demo • two suppliers converge on Rotterdam](media/cover.png)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Motion.mp4)
@@ -113,18 +86,6 @@ From the repository root (Node 22/24+ and Python 3.11+):
 **[Watch the animated walkthrough](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Motion.mp4)** · **[Read the ten-page demo deck](media/Faultline_Brief.pdf)** · **[Download the interactive replay](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Demo.html)**
 
 Open the downloaded HTML in a browser. Use the arrow keys for seven screens. Scroll to **Inspect both suppliers**, select PO-1001 and switch to **Changed notice**. Compare the missing backup terminal with the model’s status. Then repeat with PO-1003 to see a label change on an unrelated order. No key or server required.
-
-| Explore | What you can check |
-
-|---|---|
-| [Original 54-second video](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Demo.mp4) · [Narration text](media/Narration.txt) · [Timed script](media/Faultline.srt) | Both video cuts are silent. The timed script follows the nine scenes. |
-| [Playground report](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Playground.html) | Download and open the separate 7,457-record evaluation. |
-| [Experiment notebook](docs/experiment.md) · [Workflow diagram](docs/workflow.svg) | Design, results, conflicting evidence and limitations |
-| [Recorded API outputs](evidence/api) · [Paired audit](evidence/intervention_paired_comparison.json) | Compare the raw responses with the original scoring rule. |
-| [Reproduction guide](docs/reproduce.md) · [Complete repository ZIP](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip) | Replay locally before making any paid requests. |
-| [Standalone console](https://github.com/agentzeta/faultline-enterprise) | Run a fresh experiment with a private server-side SubQ key. |
-
-![How two routes converge and the evidence changes](docs/workflow.svg)
 
 ## How we used Savant
 
@@ -145,17 +106,6 @@ For PO-1019 the selected records span documents **10 to 469**. The median span f
 
 Of $25.77m, **$8.63m** shared a terminal, **$7.96m** showed different terminals and **$9.18m** lacked a complete pair. The $17.81m review queue includes both shared and unknown routes. These figures measure order value. They cannot predict losses.
 
-## Verify without an API key
-
-From this directory with Node 24 and Python 3.11+ installed, run
-
-```sh
-node replay.mjs
-node span.mjs
-cd python
-python3 -m unittest -q
-python3 reproduce.py
-```
 
 The template-specific parser also matched 32/32 on the original archive. Use that cheaper method when the format is stable. The narrow lexical control scored 0/32. It contains no generative reader and cannot represent modern retrieval systems. The [separate Playground reconstruction](evidence/playground) scored 17/20 on the supplied text. Never combine the two datasets into one accuracy claim.
 
@@ -168,5 +118,18 @@ The template-specific parser also matched 32/32 on the original archive. Use tha
 | [evidence](evidence) | Saved responses, usage, paired audits, smoke archive and Playground transcriptions |
 | [docs](docs) | Experiment notebook, limitations, workflow graphic and reproduction instructions |
 | [replay.mjs](replay.mjs) and [span.mjs](span.mjs) | Independent text, status and locality checks against recorded evidence |
+
+
+---
+
+## Verify Everything Locally Without an API Key
+
+From the repository root (Node 22/24+ and Python 3.11+):
+
+    node replay.mjs
+    node span.mjs
+    cd python && python3 -m unittest -q && python3 reproduce.py
+
+
 
 Built with AI assistance for the SubQ Contextmaxxing competition. This is an experimental decision-support benchmark. It has no authority to approve shipments. Keep the API server local and all credentials outside Git.
