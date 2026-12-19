@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 380" role="img" aria-labelledby="t">
+<title id="t">Two routes to one terminal. After a change the backup has no confirmation.</title>
+<rect width="1080" height="380" fill="#10162e" rx="16"/>
+<g font-family="Arial,sans-serif" fill="#f8f7ff">
+<text x="44" y="48" font-size="15" letter-spacing="3" fill="#bcb4ff">FAULTLINE   /   PO-1001   /   $200,000</text>
+<text x="44" y="99" font-size="34" font-family="Georgia,serif">Two suppliers share a single point of failure.</text>
+<g fill="none" stroke-width="4"><path stroke="#97adff" d="M267 161 C391 161 359 197 468 197"/><path stroke="#fa9dc5" d="M267 237 C391 237 359 197 468 197"/><path stroke="#fa9dc5" stroke-dasharray="7 6" d="M267 237 Q348 297 468 297"/></g>
+<g font-size="20"><text x="44" y="168">Helios · primary</text><text x="44" y="244">Vanguard · backup</text><text x="488" y="191">Rotterdam Berth 7</text><text x="488" y="289">Savannah proposed, then signed</text></g>
+<g fill="#b9c6ea" font-size="17"><text x="488" y="218">Two dispatches confirm the same berth.</text><text x="488" y="316">The new backup lacks a separate active receipt.</text></g>
+<text x="44" y="353" fill="#c4bbff" font-size="15">469 shuffled documents   /   Savant extracts evidence   /   Code checks both routes   /   A reviewer resolves conflicts</text>
+</g></svg>
