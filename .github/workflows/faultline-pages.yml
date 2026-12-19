@@ -24,6 +24,7 @@ jobs:
       - name: Stage portable pages and media
         run: |
           mkdir site
+          cp investors.html site/
           cp -r product-assets media marketing.html product.html showcase.html site/
           cp product.html site/index.html
           touch site/.nojekyll
