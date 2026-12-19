@@ -8,7 +8,13 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 *All purchase orders, suppliers, amendments, dispatch notices, and dollar amounts are synthetic.*
 
----
+
+## Watch the Demos & Inspect Evidence
+
+Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
+
+Workbench APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
+
 
 ## Watch the Two-Voice Demos & Launch the Workbench
 
@@ -58,44 +64,7 @@ node span.mjs
 cd python && python3 -m unittest -q && python3 reproduce.py
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-*******
-**Two suppliers. One port.** A buyer has a $200,000 order for inverter modules. Both its main supplier and its backup ship through Rotterdam Berth 7. If that berth closes, who can still deliver?
-
-Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled procurement and M&A archive in **one pass**—without hints, pre-filters, or retrieved passages—reconstruct dual provenance chains per order, **fail closed when carrier dispatch confirmation is missing**, and stay calibrated when **1 document out of 469** changes.
-
-*All purchase orders, suppliers, amendments, dispatch notices, and dollar amounts are synthetic.*
-
----
-
-## Watch the Demos & Inspect Evidence
-
-Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
-
-APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
-
-| Artifact | What It Shows |
+| Artifacts | What They Show |
 |---|---|
 | **[Watch the Hackathon Walkthrough (`Faultline_Hackathon_Demo.mp4`)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Hackathon_Demo.mp4)** | **2m 09s two-voice live screencast walkthrough:** Clean Workbench reset, running Seed-19 (`low` effort / `32,000` max tokens), parallel 3-Track experiments (Terminal + 200,568-token Playground + Workbench API), Portfolio `$8.63M` shared / `$17.81M` review queue, single-document intervention (`DRAFT-PROP-1001-B` + `13` status-inconsistent orders caught), `usage.json` telemetry, Archive Explorer, and ZIP export |
 | **[Watch the FAULT Kinetic Pitch (`Faultline_Prize_Demo.mp4`)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Prize_Demo.mp4)** | **1m 57s two-voice animated product story** starring **FAULT**, catching converging routes, stale notices, and silent overconfidence across 4 acts |
