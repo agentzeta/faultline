@@ -4,12 +4,6 @@ Faultline checks whether backup suppliers share a port. SubQ Savant 1.4 read 469
 
 **Two suppliers. One port.** A buyer has a $200,000 order for inverter modules. Both its main supplier and its backup ship through Rotterdam Berth 7. If that berth closes, who can still deliver?
 
-Faultline tests whether SubQ Savant 1.4 can reconstruct both routes in a shuffled procurement archive, cite the paperwork and recognise when a carrier has yet to confirm a change. All orders, documents and dollar amounts are synthetic.
-
-# Faultline Enterprise
-
-**Two suppliers. One port.** A buyer issues **$200,000** for SiC inverter modules across a primary supplier and a backup supplier. Both routes resolve through **Port of Rotterdam Berth 7**. If that single berth closes, **neither supplier delivers.**
-
 Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled procurement and M&A archive in **one pass**—without hints, pre-filters, or retrieved passages—reconstruct dual provenance chains per order, **fail closed when carrier dispatch confirmation is missing**, and stay calibrated when **1 document out of 469** changes.
 
 *All purchase orders, suppliers, amendments, dispatch notices, and dollar amounts are synthetic.*
