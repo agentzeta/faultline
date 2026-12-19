@@ -21,6 +21,7 @@ Live Faultline Workbench App : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881
 
 (Launch ultra sophisticated model Subq Savant to run your experiments at the click of a button on workbench created by Gemini) 
 
+Ask Agent FAULT anything, and let FAULT solve the thorny problem https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
 
 ## Watch the Demos & Launch the Workbench
 
