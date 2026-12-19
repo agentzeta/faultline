@@ -1,4 +1,4 @@
-# Faultline Enterprise (Detection of Supply Chain Risks)
+# Faultline (Detection of Supply Chain Risks)
 
 Faultline checks whether backup suppliers share a port. SubQ Savant 1.4 read 469 shuffled synthetic documents in one request and matched all 32 order outcomes. After one notice changed, all 115 supplied quotes matched their sources, yet 13 orders marked resolved lacked a terminal. Our replay separates citation accuracy from decision readiness. A second, 200,568-token Playground test exposed a stale notice.
 
@@ -9,7 +9,7 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 *All purchase orders, suppliers, amendments, dispatch notices, and dollar amounts are synthetic.*
 
 
-## Watch the Demos & Inspect Evidence
+## Watch Agent FAULT Show You the Demos
 
 Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
 
