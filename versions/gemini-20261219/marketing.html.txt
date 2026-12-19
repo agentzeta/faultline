@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faultline Enterprise — Product Brochure &amp; Media Showcase</title>
+    <meta
+      name="description"
+      content="Standalone executive marketing page for Faultline Enterprise: single-pass epistemic verification across complex document portfolios, target industries, embedded product films, executive deck, and benchmark replays."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f6f7f5;
+        --surface: #ffffff;
+        --line: #e0e3dd;
+        --ink: #171d1b;
+        --muted: #505b57;
+        --subtle: #6f7b76;
+        --spruce: #1b5e54;
+        --spruce-dark: #144840;
+        --bronze: #8f6229;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Public Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1, h2, h3, h4, .display {
+        font-family: "Fraunces", Georgia, serif;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        margin: 0;
+      }
+      .mono {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(246, 247, 245, 0.96);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--line);
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 16px 0;
+      }
+      .brand {
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 20px;
+        font-weight: 600;
+        color: var(--ink);
+        text-decoration: none;
+      }
+      nav {
+        display: flex;
+        gap: 24px;
+        font-size: 14px;
+      }
+      nav a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      nav a:hover {
+        color: var(--ink);
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 11px 18px;
+        border-radius: 6px;
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        border: 1px solid transparent;
+      }
+      .btn-primary {
+        background: var(--spruce);
+        color: #fff;
+      }
+      .btn-primary:hover {
+        background: var(--spruce-dark);
+      }
+      .btn-outline {
+        background: #fff;
+        color: var(--ink);
+        border-color: #cfd4cc;
+      }
+      .btn-outline:hover {
+        background: #eef0ec;
+      }
+      section {
+        padding: 72px 0;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--spruce);
+        letter-spacing: 0.02em;
+        margin: 0 0 12px;
+      }
+      .hero h1 {
+        font-size: clamp(2.4rem, 4.4vw, 3.9rem);
+        line-height: 1.07;
+        max-width: 18ch;
+      }
+      .hero p.lead {
+        font-size: 18px;
+        color: var(--muted);
+        max-width: 60ch;
+        margin: 22px 0 30px;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .grid-4 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: #fff;
+        overflow: hidden;
+        margin-top: 48px;
+      }
+      .pillar {
+        padding: 24px;
+        border-right: 1px solid var(--line);
+      }
+      .pillar:last-child {
+        border-right: 0;
+      }
+      .pillar h3 {
+        font-size: 19px;
+        margin: 6px 0;
+      }
+      .pillar p {
+        font-size: 13px;
+        color: var(--muted);
+        margin: 0;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+      }
+      .grid-3 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 24px;
+      }
+      .card h3 {
+        font-size: 20px;
+        margin: 6px 0 10px;
+      }
+      .card p {
+        font-size: 14px;
+        color: var(--muted);
+        margin: 0;
+      }
+      .buyer {
+        font-size: 12px;
+        font-weight: 600;
+        color: var(--spruce);
+        margin-bottom: 8px;
+      }
+      .dark-band {
+        background: #171d1b;
+        color: #f6f7f5;
+        border-radius: 14px;
+        padding: 56px 32px;
+      }
+      .dark-card {
+        background: #222b28;
+        border: 1px solid #313c38;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      .dark-card video {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #0f1412;
+        display: block;
+      }
+      .dark-card-body {
+        padding: 20px;
+      }
+      .dark-card h3 {
+        color: #fff;
+        font-size: 20px;
+        margin: 6px 0 8px;
+      }
+      .dark-card p {
+        color: #b6bfbc;
+        font-size: 13px;
+        margin: 0 0 14px;
+      }
+      .doc-tabs {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 14px;
+        margin: 28px 0 16px;
+      }
+      .doc-tab {
+        text-align: left;
+        background: #222b28;
+        color: #fff;
+        border: 1px solid #313c38;
+        border-radius: 10px;
+        padding: 18px;
+        cursor: pointer;
+      }
+      .doc-tab.active {
+        border-color: #9fc4bd;
+        background: #263532;
+      }
+      .doc-tab span {
+        display: block;
+        font-size: 11px;
+        color: #9fc4bd;
+        margin-bottom: 6px;
+      }
+      .doc-tab strong {
+        display: block;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 18px;
+        font-weight: 500;
+        margin-bottom: 6px;
+      }
+      .doc-tab small {
+        display: block;
+        font-size: 12px;
+        color: #b6bfbc;
+      }
+      .viewer-frame {
+        border: 1px solid #313c38;
+        border-radius: 10px;
+        overflow: hidden;
+        background: #0f1412;
+      }
+      .viewer-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 16px;
+        background: #1c2422;
+        border-bottom: 1px solid #313c38;
+        font-size: 12px;
+      }
+      .viewer-frame iframe,
+      .viewer-frame object {
+        width: 100%;
+        height: 640px;
+        border: 0;
+        display: block;
+        background: #111715;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        overflow: hidden;
+        font-size: 14px;
+      }
+      th, td {
+        padding: 14px 16px;
+        text-align: left;
+        border-bottom: 1px solid #eef0ec;
+      }
+      th {
+        background: #f0f2ee;
+        font-size: 12px;
+        color: var(--muted);
+        font-weight: 600;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        background: #fff;
+        padding: 28px 0;
+        font-size: 13px;
+        color: var(--subtle);
+        margin-top: 48px;
+      }
+      @media (max-width: 720px) {
+        nav { display: none; }
+        .pillar { border-right: 0; border-bottom: 1px solid var(--line); }
+        .dark-band { padding: 36px 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">Faultline</a>
+        <nav>
+          <a href="#capabilities">Capabilities</a>
+          <a href="#industries">Industries</a>
+          <a href="#media">Films &amp; Deck</a>
+          <a href="#validation">Validation</a>
+        </nav>
+        <a class="btn btn-primary" href="./">Open App &amp; Workbench</a>
+      </div>
+    </header>
+
+    <main id="top" class="wrap">
+      <section class="hero">
+        <p class="eyebrow">Faultline Enterprise · Agent FAULT · Standalone Brochure</p>
+        <h1>Single-pass epistemic auditing for complex document portfolios.</h1>
+        <p class="lead">
+          Faultline enables operations, legal, underwriting, and regulatory leaders to evaluate entire unsorted archives together—resolving cross-entity aliases, enforcing temporal authority, checking exact quotes cryptographically, and escalating every incomplete decision for human review.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#media">Watch Films &amp; Read Deck</a>
+          <a class="btn btn-outline" href="./">Launch Full App</a>
+        </div>
+
+        <div class="grid-4">
+          <div class="pillar">
+            <p class="eyebrow">Ingestion</p>
+            <h3>Single-Pass Context</h3>
+            <p>Reads entire portfolios jointly so distant entity aliases stay connected.</p>
+          </div>
+          <div class="pillar">
+            <p class="eyebrow">Integrity</p>
+            <h3>SHA-256 Provenance</h3>
+            <p>Verifies exact source byte matches independently before approval.</p>
+          </div>
+          <div class="pillar">
+            <p class="eyebrow" style="color: var(--bronze)">Control</p>
+            <h3>Fail-Closed Abstention</h3>
+            <p>Holds conflicting, superseded, or truncated records in review queues.</p>
+          </div>
+          <div class="pillar">
+            <p class="eyebrow" style="color: var(--muted)">Governance</p>
+            <h3>Audit-Ready Exports</h3>
+            <p>Produces reproducible ledgers, raw outputs, and sensitivity reports.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="capabilities">
+        <p class="eyebrow">Platform Capabilities</p>
+        <h2 style="font-size: 34px; margin-bottom: 24px;">
+          Designed for high-stakes decisions where plausible summaries are not enough.
+        </h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Multi-Hop Entity Resolution</h3>
+            <p>Links legal entities, M&amp;A aliases, divisions, and physical or digital infrastructure across unsorted document rooms without Top-K retrieval loss.</p>
+          </div>
+          <div class="card">
+            <h3>Temporal Precedence</h3>
+            <p>Separates active executed amendments from unsigned drafts and superseded historical notices—even when older text reads more directly.</p>
+          </div>
+          <div class="card">
+            <h3>Status Consistency Gating</h3>
+            <p>Blocks silent overconfidence by demoting any record labeled resolved when a required leg, date, or confirmation is missing.</p>
+          </div>
+          <div class="card">
+            <h3>Perturbation Auditing</h3>
+            <p>Measures both target sensitivity and unrelated portfolio regressions whenever a single source document changes mid-cycle.</p>
+          </div>
+          <div class="card">
+            <h3>Honest Baseline Routing</h3>
+            <p>Benchmarks long-context models against deterministic rule parsers so rigid schemas stay cheap and fast while irregular prose gets full reasoning.</p>
+          </div>
+          <div class="card">
+            <h3>SaaS, VPC, or SDK</h3>
+            <p>Available as a managed business workspace, customer-hosted VPC deployment, or embeddable verification layer inside agentic pipelines.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="industries">
+        <p class="eyebrow">Target Industries</p>
+        <h2 style="font-size: 34px; margin-bottom: 24px;">
+          Eight enterprise verticals built on the same verification core.
+        </h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="buyer">COOs · VP Supply Chain · CPOs</div>
+            <h3>Multi-Tier Supply Chain Continuity</h3>
+            <p>Exposes shared ports, fabs, customs annexes, or sub-tier choke points across independently named suppliers and executed amendments.</p>
+          </div>
+          <div class="card">
+            <div class="buyer">PE Deal Teams · General Counsel</div>
+            <h3>M&amp;A Data-Room &amp; Change-of-Control</h3>
+            <p>Identifies buried side letters, schedules, and addenda modifying assignment, indemnity, or consent clauses across virtual data rooms.</p>
+          </div>
+          <div class="card">
+            <div class="buyer">Chief Underwriting Officers · CROs</div>
+            <h3>Insurance &amp; Reinsurance Accumulation</h3>
+            <p>Maps correlated property, marine, cyber, and business-interruption exposures accumulating onto a single physical or digital node.</p>
+          </div>
+          <div class="card">
+            <div class="buyer">VP Regulatory Affairs · Biopharma</div>
+            <h3>Clinical Protocol &amp; Safety Filings</h3>
+            <p>Enforces amendment chronology across IRB approvals, protocol versions, and site notices to prevent citing superseded criteria.</p>
+          </div>
+          <div class="card">
+            <div class="buyer">Credit Funds · Corporate Treasury</div>
+            <h3>Private Credit &amp; Debt Indentures</h3>
+            <p>Traces nested basket permissions, waivers, and collateral guarantees across multi-year credit agreement families.</p>
+          </div>
+          <div class="card">
+            <div class="buyer">CISOs · Privacy Counsel · GRC</div>
+            <h3>Enterprise Vendor &amp; Compliance Audits</h3>
+            <p>Reconciles SOC 2 bridge letters, subprocessor disclosures, and legacy DPAs after vendor acquisitions or regional expansions.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="media">
+        <div class="dark-band">
+          <p class="eyebrow" style="color: #9fc4bd;">Embedded Media &amp; Evidence Library</p>
+          <h2 style="color: #fff; font-size: 34px; margin-bottom: 10px;">
+            Watch every film, read the deck, and explore replays directly here.
+          </h2>
+          <p style="color: #b6bfbc; font-size: 14px; margin: 0 0 28px;">
+            All media is served directly from this bundle—no GitHub or external preview redirects.
+          </p>
+
+          <div class="grid-2">
+            <div class="dark-card">
+              <video controls preload="metadata">
+                <source src="media/Faultline_Hackathon_Demo.mp4" type="video/mp4" />
+              </video>
+              <div class="dark-card-body">
+                <p class="mono" style="color: #9fc4bd; font-size: 11px; margin-bottom: 6px;">2m 09s · Product Walkthrough</p>
+                <h3>Verification Workbench &amp; 3-Track Audit</h3>
+                <p>Walks through reset state, single-pass execution, exposure breakdown, perturbation testing, and reproducible export bundles.</p>
+                <a class="btn btn-outline" style="padding: 7px 12px; font-size: 12px;" href="media/Faultline_Hackathon_Demo.mp4" download>Download MP4</a>
+              </div>
+            </div>
+
+            <div class="dark-card">
+              <video controls preload="metadata">
+                <source src="media/Faultline_Prize_Demo.mp4" type="video/mp4" />
+              </video>
+              <div class="dark-card-body">
+                <p class="mono" style="color: #9fc4bd; font-size: 11px; margin-bottom: 6px;">1m 57s · Executive Narrative</p>
+                <h3>Agent FAULT Story &amp; Market Thesis</h3>
+                <p>Visual briefing explaining hidden convergence, stale citations, and fail-closed epistemic verification.</p>
+                <a class="btn btn-outline" style="padding: 7px 12px; font-size: 12px;" href="media/Faultline_Prize_Demo.mp4" download>Download MP4</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="doc-tabs" role="tablist">
+            <button class="doc-tab active" data-src="media/Faultline_Brief.pdf" data-kind="pdf" data-title="Executive Architecture Deck (PDF)">
+              <span>PDF · 10 Pages</span>
+              <strong>Executive Architecture Deck</strong>
+              <small>Core system overview, empirical summary, and deployment stopping rules.</small>
+            </button>
+            <button class="doc-tab" data-src="media/Faultline_Demo.html" data-kind="html" data-title="Case Study 01 Interactive Replay">
+              <span>HTML · Interactive</span>
+              <strong>Case Study 01 Replay</strong>
+              <small>Explore recorded baseline vs. perturbed single-document evidence chains.</small>
+            </button>
+            <button class="doc-tab" data-src="media/Faultline_Playground.html" data-kind="html" data-title="200k-Token Scale Report">
+              <span>HTML · Interactive</span>
+              <strong>200k-Token Scale Report</strong>
+              <small>7,457-record evaluation illustrating temporal drift detection at scale.</small>
+            </button>
+          </div>
+
+          <div class="viewer-frame">
+            <div class="viewer-bar">
+              <span id="viewer-title" style="font-weight: 600;">Executive Architecture Deck (PDF)</span>
+              <a id="viewer-download" href="media/Faultline_Brief.pdf" download style="color: #9fc4bd; text-decoration: none; font-weight: 600;">Download file</a>
+            </div>
+            <div id="viewer-container">
+              <object data="media/Faultline_Brief.pdf" type="application/pdf">
+                <iframe src="media/Faultline_Brief.pdf" title="Executive Architecture Deck"></iframe>
+              </object>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="validation">
+        <p class="eyebrow">Validation Study 01 · Supply-Chain Continuity</p>
+        <h2 style="font-size: 30px; margin-bottom: 18px;">Empirical benchmark results behind the platform architecture.</h2>
+        <div style="overflow-x: auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>Track</th>
+                <th>Scope</th>
+                <th>Measured Result</th>
+                <th>Design Implication</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Track 1 · CLI Harness</strong></td>
+                <td>Opaque entity IDs &amp; alias chains</td>
+                <td class="mono">Hardened schema checks</td>
+                <td>Prevents keyword guessing; exposes citation drift early.</td>
+              </tr>
+              <tr>
+                <td><strong>Track 2 · Playground</strong></td>
+                <td>7,457 records · 200,568 tokens</td>
+                <td class="mono">17/20 exact · 107/107 quotes</td>
+                <td>Proved real quotes can be superseded without active dispatch.</td>
+              </tr>
+              <tr>
+                <td><strong>Track 3 · API + Perturbation</strong></td>
+                <td>469 shuffled docs · 1-doc edit</td>
+                <td class="mono">32/32 base · 19/32 strict</td>
+                <td>Caught 13 incomplete orders mislabeled resolved post-edit.</td>
+              </tr>
+              <tr>
+                <td><strong>Control Baselines</strong></td>
+                <td>Template parser vs. Top-5 RAG</td>
+                <td class="mono">32/32 (4 ms) vs. 0/32 (20 ms)</td>
+                <td>Route stable templates to parsers; reserve reasoning for messy prose.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px;">
+        <span>Faultline Enterprise · Single-Pass Epistemic Verification Platform</span>
+        <div style="display: flex; gap: 20px;">
+          <a href="./" style="color: var(--ink); text-decoration: none;">Open Interactive App</a>
+          <a href="https://github.com/agentzeta/faultline" target="_blank" rel="noreferrer" style="color: var(--muted); text-decoration: none;">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const tabs = document.querySelectorAll('.doc-tab');
+      const titleEl = document.getElementById('viewer-title');
+      const dlEl = document.getElementById('viewer-download');
+      const container = document.getElementById('viewer-container');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => t.classList.remove('active'));
+          tab.classList.add('active');
+          const src = tab.getAttribute('data-src');
+          const kind = tab.getAttribute('data-kind');
+          const title = tab.getAttribute('data-title');
+          titleEl.textContent = title;
+          dlEl.setAttribute('href', src);
+          if (kind === 'pdf') {
+            container.innerHTML = `<object data="${src}" type="application/pdf"><iframe src="${src}" title="${title}"></iframe></object>`;
+          } else {
+            container.innerHTML = `<iframe src="${src}" title="${title}"></iframe>`;
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

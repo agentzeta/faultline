@@ -1,0 +1,41 @@
+# Create & Push Clean Repo `agentzeta/faultline-V2` (Zero Meridian Contamination)
+
+`https://github.com/agentzeta/faultline-V2` currently exists as an **empty public repository**. Follow these exact steps to push all code, updated `index.html`, updated `README.md`, and our two new voiceover demos (`Faultline_Hackathon_Demo.mp4` + `Faultline_Prize_Demo.mp4`) into it.
+
+---
+
+## Step 1 · Download the Valid ZIP From Inside the Workbench
+
+Do **not** right-click `/api/export/...` links from chat outside the iframe (AI Studio redirects external hits to `__cookie_check.html`, which saves an HTML file that causes `error: cannot open zipfile`).
+
+Instead, inside the running **Faultline Enterprise** Workbench tab:
+1. Scroll to **Generation Telemetry & Artefact Export**.
+2. Click **`Full Repo + Videos ZIP`** (`faultline-v2-repo.zip`, `~14 MB`).
+
+*(You can also click **`Hackathon Demo (.mp4)`** right next to it to grab `Faultline_Hackathon_Demo.mp4` directly for your X post.)*
+
+---
+
+## Step 2 · Push `faultline-v2-repo.zip` to `agentzeta/faultline-V2`
+
+Run these commands on your Mac terminal:
+
+```sh
+mkdir faultline-V2 && cd faultline-V2
+unzip ~/Downloads/faultline-v2-repo.zip
+git init -b main
+git add .
+git commit -m "Faultline Enterprise V2 — two-voice demos, 3-track evidence, SHA-256 verifier"
+git remote add origin https://github.com/agentzeta/faultline-V2.git
+git push -u origin main
+```
+
+Every link in `README.md` (`media/Faultline_Hackathon_Demo.mp4`, `media/Faultline_Prize_Demo.mp4`, `media/Faultline_Brief.pdf`, `htmlpreview.github.io` links for `Faultline_Demo.html` & `Faultline_Playground.html`) will work immediately on `https://github.com/agentzeta/faultline-V2`.
+
+---
+
+## Step 3 · Enable GitHub Pages (Optional Instant Browser Hosting)
+
+1. Open `https://github.com/agentzeta/faultline-V2/settings/pages`.
+2. Set **Branch** = `main` / `/ (root)` and click **Save**.
+3. Wait 1–2 minutes for direct HTTPS hosting of `media/Faultline_Demo.html`, `media/Faultline_Playground.html`, and `media/Faultline_Brief.pdf`.

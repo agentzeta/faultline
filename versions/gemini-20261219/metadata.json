@@ -1,0 +1,6 @@
+{
+  "name": "Faultline Enterprise — Long-Context Epistemic Verifier",
+  "description": "Standalone Faultline Enterprise benchmark and SHA-256 epistemic provenance verifier for single-pass multi-document reasoning on SubQ Savant 1.4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
