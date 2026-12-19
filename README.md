@@ -13,7 +13,9 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
 
-Animated Voice Demo of Workbench : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Prize_Demo.mp4
+Product Pitch : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Prize_Demo.mp4
+
+Demo of Workbench We Built : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Hackathon_Demo.mp4
 
 Workbench APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
