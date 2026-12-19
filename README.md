@@ -17,7 +17,7 @@ Product Pitch : https://github.com/agentzeta/faultline/blob/main/media/Faultline
 
 Demo of Workbench We Built : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Hackathon_Demo.mp4
 
-Workbench APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
+Live Faultline Workbench App : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
 
 ## Watch the Demos & Launch the Workbench
