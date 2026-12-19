@@ -129,14 +129,8 @@ The template-specific parser also matched 32/32 on the original archive. Use tha
 ## Deployment Targets (Which Branch to Deploy)
 
 Target	Branch	Build Command	What Works Live
-## GitHub Pages (agentzeta.github.io/faultline)	main	GITHUB_PAGES=true npm run build (publish dist/)	Architectural Agent FAULT landing page, infographics, embedded MP4s/PDFs, Reset Runs, and offline client-side Load Recorded Seed-19 Replay
-## Vercel / Full-Stack Node	main (or agent-fault-app)	npm run build (start: node server.ts)	Everything above plus live POST /api/savant/run (requires SUBQ_API_KEY) and live Ask FAULT advisor chat POST /api/fault-chat (requires GEMINI_API_KEY)
-
-
-
-
-
-
+GitHub Pages (agentzeta.github.io/faultline)	main	GITHUB_PAGES=true npm run build (publish dist/)	Architectural Agent FAULT landing page, infographics, embedded MP4s/PDFs, Reset Runs, and offline client-side Load Recorded Seed-19 Replay
+Vercel / Full-Stack Node	main (or agent-fault-app)	npm run build (start: node server.ts)	Everything above plus live POST /api/savant/run (requires SUBQ_API_KEY) and live Ask FAULT advisor chat POST /api/fault-chat (requires GEMINI_API_KEY)
 
 
 
