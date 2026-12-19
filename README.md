@@ -98,27 +98,12 @@ From the repository root (Node 22/24+ and Python 3.11+):
     cd python && python3 -m unittest -q && python3 reproduce.py
 
 
+<img width="1258" height="789" alt="Screenshot 2026-12-19 at 05 07 28" src="https://github.com/user-attachments/assets/2c1d80ec-0370-47ab-9779-b999044b3a81" />
 
 
+<img width="1232" height="822" alt="Screenshot 2026-12-19 at 05 08 02" src="https://github.com/user-attachments/assets/d0780a77-283b-4a00-bc3b-d5c2525c935d" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="1251" height="800" alt="Screenshot 2026-12-19 at 05 08 34" src="https://github.com/user-attachments/assets/aadf5334-a723-4ea7-97cb-6fe202587a85" />
 
 
 ## Watch the experiment
