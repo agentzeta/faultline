@@ -135,3 +135,5 @@ From the repository root (Node 22/24+ and Python 3.11+):
 
 
 Built with AI assistance for the SubQ Contextmaxxing competition. This is an experimental decision-support benchmark. It has no authority to approve shipments. Keep the API server local and all credentials outside Git.
+
+Team: 6.3 Astra , Gemini Hydrogen, SubQ Savant and 1 Human 
