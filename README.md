@@ -19,6 +19,8 @@ Demo of Workbench We Built : https://github.com/agentzeta/faultline/blob/main/me
 
 Live Faultline Workbench App : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
+(Launch ultra sophisticated model Subq Savant to run your experiments at the click of a button on workbench created by Gemini) 
+
 
 ## Watch the Demos & Launch the Workbench
 
