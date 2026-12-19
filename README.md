@@ -1,5 +1,7 @@
 # Faultline Enterprise
 
+Faultline checks whether backup suppliers share a port. SubQ Savant 1.4 read 469 shuffled synthetic documents in one request and matched all 32 order outcomes. After one notice changed, all 115 supplied quotes matched their sources, yet 13 orders marked resolved lacked a terminal. Our replay separates citation accuracy from decision readiness. A second, 200,568-token Playground test exposed a stale notice.
+
 **Two suppliers. One port.** A buyer has a $200,000 order for inverter modules. Both its main supplier and its backup ship through Rotterdam Berth 7. If that berth closes, who can still deliver?
 
 Faultline tests whether SubQ Savant 1.4 can reconstruct both routes in a shuffled procurement archive, cite the paperwork and recognise when a carrier has yet to confirm a change. All orders, documents and dollar amounts are synthetic.
