@@ -33,6 +33,8 @@ https://agentzeta.github.io/faultline/marketing.html
 
 https://agentzeta.github.io/faultline/media/Investors.html
 
+https://agentzeta.github.io/faultline/product.html
+
 https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
 
 ## Watch the Demos & Launch the Workbench
