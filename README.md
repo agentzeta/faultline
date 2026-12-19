@@ -79,7 +79,7 @@ docs/screenshots/ask-fault-chat.png
 ![How two routes converge and how a single edited document changes the evidence](docs/workflow.svg)
 
 
-## Watch the experiment
+## Watch the experiment (silent version)
 
 [![Watch the 54-second Faultline demo • two suppliers converge on Rotterdam](media/cover.png)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Motion.mp4)
 
