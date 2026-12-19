@@ -1,5 +1,7 @@
 # Faultline (Detection of Supply Chain Risks)
 
+**[Investor showcase](https://agentzeta.github.io/faultline/investors.html)** · [Pitch deck](media/Faultline_Investor.pdf) · [Screening room](https://agentzeta.github.io/faultline/showcase.html) · [How we built Faultline](docs/BUILDING_FAULTLINE.md)
+
 Faultline checks whether backup suppliers share a port. SubQ Savant 1.4 read 469 shuffled synthetic documents in one request and matched all 32 order outcomes. After one notice changed, all 115 supplied quotes matched their sources, yet 13 orders marked resolved lacked a terminal. Our replay separates citation accuracy from decision readiness. A second, 200,568-token Playground test exposed a stale notice.
 
 **Two suppliers. One port.** A buyer issues **$200,000** for SiC inverter modules across a primary supplier and a backup supplier. Both routes resolve through **Port of Rotterdam Berth 7**. If that single berth closes, **neither supplier delivers.**
