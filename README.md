@@ -23,7 +23,13 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 (Launch ultra sophisticated long context model Subq Savant to run your experiments at the click of a button on workbench created by Gemini) 
 
-**Landing Page** : Ask Agent FAULT anything, and let FAULT solve the thorny problem https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
+**Landing Page** : Ask Agent FAULT anything, and let FAULT solve the thorny problem 
+
+https://agentzeta.github.io/faultline/showcase.html
+
+https://agentzeta.github.io/faultline/marketing.html
+
+https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
 
 ## Watch the Demos & Launch the Workbench
 
