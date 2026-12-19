@@ -11,17 +11,17 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 ## Watch Agent FAULT Show You the Demos
 
-Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
+**Animated Voice Demo of Agent Fault** : https://x.com/misskhan/status/2134130092087324876
 
-Product Pitch : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Prize_Demo.mp4
+**Product Pitch** : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Prize_Demo.mp4
 
-Demo of Workbench We Built : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Hackathon_Demo.mp4
+**Demo of Workbench We Built** (to run the experiments) : https://github.com/agentzeta/faultline/blob/main/media/Faultline_Hackathon_Demo.mp4
 
-Live Faultline Workbench App : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
+**Live Faultline Workbench App** : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
-(Launch ultra sophisticated model Subq Savant to run your experiments at the click of a button on workbench created by Gemini) 
+(Launch ultra sophisticated long context model Subq Savant to run your experiments at the click of a button on workbench created by Gemini) 
 
-Ask Agent FAULT anything, and let FAULT solve the thorny problem https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
+**Landing Page** : Ask Agent FAULT anything, and let FAULT solve the thorny problem https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/assets/aistudio/Faultline_Prize_Demo.mp4
 
 ## Watch the Demos & Launch the Workbench
 
