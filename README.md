@@ -4,9 +4,22 @@
 
 Faultline tests whether SubQ Savant 1.4 can reconstruct both routes in a shuffled procurement archive, cite the paperwork and recognise when a carrier has yet to confirm a change. All orders, documents and dollar amounts are synthetic.
 
-**[Download the interactive demo](https://raw.githubusercontent.com/agentzeta/faultline/main/index.html)** · [Experiment report](docs/experiment.md) · [Recorded evidence](evidence/api) · [Reproduction guide](docs/reproduce.md)
+## Watch the experiment
 
-Save the raw file as `index.html` and open it locally, or download this repository and double-click `index.html`. Use the arrow keys for seven screens. Scroll down to compare any order under **Original API repeat** and **Changed notice**. This replay has no network dependency.
+[![Watch the 54-second Faultline demo • two suppliers converge on Rotterdam](media/cover.png)](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Motion.mp4)
+
+**[Watch the animated walkthrough](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Motion.mp4)** · **[Read the ten-page demo deck](media/Faultline_Brief.pdf)** · **[Download the interactive replay](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Demo.html)**
+
+Open the downloaded HTML in a browser. Use the arrow keys for seven screens. Scroll to **Inspect both suppliers**, select PO-1001 and switch to **Changed notice**. Compare the missing backup terminal with the model’s status. Then repeat with PO-1003 to see a label change on an unrelated order. No key or server required.
+
+| Explore | What you can check |
+|---|---|
+| [Original 54-second video](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Demo.mp4) · [Narration text](media/Narration.txt) · [Timed script](media/Faultline.srt) | Both video cuts are silent. The timed script follows the nine scenes. |
+| [Playground report](https://github.com/agentzeta/faultline/raw/refs/heads/main/media/Faultline_Playground.html) | Download and open the separate 7,457-record evaluation. |
+| [Experiment notebook](docs/experiment.md) · [Workflow diagram](docs/workflow.svg) | Design, results, conflicting evidence and limitations |
+| [Recorded API outputs](evidence/api) · [Paired audit](evidence/intervention_paired_comparison.json) | Compare the raw responses with the original scoring rule. |
+| [Reproduction guide](docs/reproduce.md) · [Complete repository ZIP](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip) | Replay locally before making any paid requests. |
+| [Standalone console](https://github.com/agentzeta/faultline-enterprise) | Run a fresh experiment with a private server-side SubQ key. |
 
 ![How two routes converge and the evidence changes](docs/workflow.svg)
 

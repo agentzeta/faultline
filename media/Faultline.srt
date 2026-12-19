@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:05,950
+Two suppliers, one port. If Rotterdam closes, can the backup deliver?
+
+2
+00:00:06,000 --> 00:00:11,950
+Sub Q Savant read four hundred and sixty-nine shuffled documents in one request.
+
+3
+00:00:12,000 --> 00:00:17,950
+Over eight million dollars in synthetic orders shared a terminal with their backup.
+
+4
+00:00:18,000 --> 00:00:23,950
+We changed one notice. It named Savannah, but the separate manifest still said inactive.
+
+5
+00:00:24,000 --> 00:00:29,950
+Look at the original order. Both suppliers use Rotterdam, berth seven.
+
+6
+00:00:30,000 --> 00:00:35,950
+Now the backup terminal is blank. The model still says resolved.
+
+7
+00:00:36,000 --> 00:00:41,950
+All one hundred and fifteen quotes matched. Thirteen orders still lacked a terminal.
+
+8
+00:00:42,000 --> 00:00:47,950
+In a second archive, a genuine quote pointed to an outdated route.
+
+9
+00:00:48,000 --> 00:00:53,950
+Before relying on a backup, check what the carrier actually confirmed.
