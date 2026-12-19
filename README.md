@@ -12,7 +12,9 @@ Faultline benchmarks whether **`subq-savant-1.4`** can read an entire shuffled p
 
 ## Watch the Demos & Inspect Evidence
 
-https://x.com/misskhan/status/2134130092087324876
+Animated Voice Demo of Agent Fault : https://x.com/misskhan/status/2134130092087324876
+
+APP : https://ais-dev-437zzpmeustfklzzunvaa5-1019933881765.europe-west2.run.app/
 
 | Artifact | What It Shows |
 |---|---|
@@ -23,7 +25,9 @@ https://x.com/misskhan/status/2134130092087324876
 | **[Read the 10-Page Executive Deck (`Faultline_Brief.pdf`)](media/Faultline_Brief.pdf)** | Visual summary of single-pass architecture, `$25.77M` portfolio breakdown, and deployment stopping rules |
 | **[Explore the Standalone Workbench Repo](https://github.com/agentzeta/faultline-enterprise)** · **[Download Kit ZIP](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip)** | Full React + Express + SHA-256 epistemic verifier console; includes **Reset Runs** and 1-click **Load Recorded Seed-19 Replay** (no `SUBQ_API_KEY` required to inspect) |
 
+
 ![How two routes converge and how a single edited document changes the evidence](docs/workflow.svg)
+
 
 ---
 
