@@ -1,3 +1,15 @@
+# Faultline • Enterprise decision review
+
+Before a team shares a report, books an expense or acts on an exception, it needs to establish what supports that action and whether the approval is still current. Faultline gives reviewers a record of the supporting evidence and highlights changes that warrant another look.
+
+[**Review Studio**](https://agentzeta.github.io/faultline/product-assets/review/product.html) · [Marketing](https://agentzeta.github.io/faultline/product-assets/review/marketing.html) · [Showcase](https://agentzeta.github.io/faultline/product-assets/review/showcase.html) · [**Investor pitch deck**](https://agentzeta.github.io/faultline/product-assets/review/pitch.html) · [Field guide](https://agentzeta.github.io/faultline/product-assets/review/guide.html) · [Screening room](https://agentzeta.github.io/faultline/showcase.html)
+
+![From approval to amendment and renewed review](https://agentzeta.github.io/faultline/product-assets/review/Sequence.svg)
+
+Try a simulated review, introduce a later amendment and inspect the history. The public product preview runs locally with fictional inputs. The original long-context research and its validation materials follow.
+
+---
+
 # Faultline (Detection of Supply Chain Risks)
 
 **[Investor showcase](https://agentzeta.github.io/faultline/investors.html)** · [Pitch deck](media/Faultline_Investor.pdf) · [Screening room](https://agentzeta.github.io/faultline/showcase.html) · [How we built Faultline](docs/BUILDING_FAULTLINE.md)

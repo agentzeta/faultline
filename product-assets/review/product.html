@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Faultline • Review Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18203d;background:#f3f4fa;font:16px/1.55 system-ui}main,nav{max-width:1190px;margin:auto;padding:26px 4%}header{background:#131834;color:white}nav,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav b{margin-right:auto;font:28px Georgia}nav a{color:#dddafa;text-decoration:none;font-size:14px}h1,h2{font:normal clamp(38px,4.6vw,66px)/1.06 Georgia;margin:18px 0;letter-spacing:-.03em}h2{font-size:30px}p{max-width:760px}small,label,dt{font:600 12px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase;color:#565f82}header p,header small{color:#c2c9ed}section{background:white;border-radius:18px;padding:26px;margin:14px 0;border:1px solid #dedff1}select,input,button{padding:12px 14px;border:1px solid #c4c8df;background:#f7f7ff;color:#232856;border-radius:9px;font:inherit;max-width:100%}button{cursor:pointer;background:#404396;color:white;border:none}button:disabled{opacity:.45;cursor:default}button.light{background:#e8e6fa;color:#26285e}.layout{display:grid;grid-template-columns:1.24fr 1fr;gap:20px}label{display:block;margin:14px 0 5px}#inputs select{width:100%}aside{border-left:3px solid #9793e0;padding:12px 16px;background:#f4f4fd;margin:18px 0}li{margin:9px 0}#status{color:#8d355c}summary{cursor:pointer}dd{margin:0 0 12px}a{color:#50458e}@media(max-width:760px){.layout{display:block}section{padding:18px}nav{gap:12px}}
+</style><header><nav><b>Faultline / Review Studio</b><a href="marketing.html">Overview</a><a href="showcase.html">Showcase</a><a href="guide.html">Architecture</a><a href="pitch.html">Investors</a></nav><main><small>Interactive prototype　/　Local examples only</small><h1>What changed since approval?</h1><p>Check a proposed action against its evidence. Record a review, change one fact and see whether the original decision still holds.</p></main></header>
+<main><div class="row"><label for="flow">Workflow</label><select id="flow"></select><button id="reset" class="light">Reset example</button><a href="classic.html">Custom checklist ↗</a></div>
+<div class="layout"><section><small>01　/　Proposed action</small><h2 id="action"></h2><p id="description"></p><div id="inputs"></div><div id="fund"><div class="row"><div><label for="cost">Invoice GBP</label><input id="cost" type="number" value="120000" min="1" max="1000000000"></div><div><label for="share">Fund share %</label><input id="share" type="number" value="80" min="0" max="100"></div></div><aside id="amount"></aside></div><button class="light" id="event">Simulate a later amendment</button></section>
+<section><small>02　/　Review decision</small><h2 id="status" aria-live="polite"></h2><div id="issues"></div><aside id="change"></aside><div class="row"><button id="sign">Record simulated review</button><button id="download" class="light">Export JSON</button></div><h2>Decision history</h2><ol id="history"></ol><small>Boundary</small><p>Inputs are fictional assertions. No source authentication, durable approval or external action occurs. Switching cases clears local history. Export first to retain a copy.</p></section></div>
+<section><small>03　/　Value calculator · illustrative assumptions</small><h2>What would make the review pay?</h2><div class="row" id="calc"></div><aside id="value"></aside>Capacity is valued at loaded labour cost. Cash savings require a reduction in actual spend. Excludes integration, errors and avoided losses.</section></main>
+<script>
+const $=id=>document.getElementById(id);
+const types=[
+['Fund operations','Allocate a diligence invoice','Check the basis for charging Fund A and a co-investment vehicle. This fictional policy requires an 80/20 split.','Executed cost policy|Legal','Participant schedule|Deal operations','Independent sign-off|Controller'],
+['Enterprise AI','Share an analysis externally','An assistant proposes sending a report to an outside adviser.','Recipient entitlement|Account owner','Data classification|Privacy lead','Release approval|Data owner'],
+['Private credit','Apply a covenant waiver','Check the facility, measurement date and permitted exception.','Facility schedule|Credit officer','Signed waiver|Legal','Test certificate|Monitoring team'],
+['Procurement','Change a supplier','Check the contracting party and the confirmation tied to its latest instruction.','Contract|Procurement','Counterparty record|Vendor desk','Confirmation|Operations'],
+['Insurance','Refer a coverage exception','Check the operative endorsement before a claims review.','Policy period|Underwriter','Endorsement|Coverage team','Incident record|Claims'],
+['Research','Release a methods reference','Check that the referenced supplement is available to readers.','Publication version|Editor','Supplement reference|Librarian','Access check|Reviewer'],
+['Agent payments','Resolve a payment query','Match a spend request to authority and provider status. An uncertain result requires reconciliation.','Spending authority|Treasury','Beneficiary confirmation|Payments desk','Provider receipt|Reconciliation team']];
+types.forEach((x,i)=>$('flow').add(new Option(x[0],i)));
+let log,review,fields,version,report,stale;
+function draw(){
+ const f=+$('flow').value,t=types[f];log=[];stale=false;review=null;version=1;
+ $('action').textContent=t[1];$('description').textContent=t[2];$('fund').hidden=f!==0;$('inputs').replaceChildren();$('cost').value=120000;$('share').value=80;
+ fields=t.slice(3).map((item,i)=>{const [name,owner]=item.split('|'),sel=document.createElement('select'),lab=document.createElement('label');lab.textContent=name+' · '+owner;lab.htmlFor=sel.id='s'+i;for(const v of ['Current','Missing','Draft','Expired','Wrong scope','Conflict','Withdrawn'])sel.add(new Option(v));sel.onchange=()=>run(name+' → '+sel.value);$('inputs').append(lab,sel);return {name,owner,sel}});
+ run('Case opened')
+}
+function run(event){
+ const fund=$('flow').value==='0',total=$('cost').valueAsNumber,p=$('share').valueAsNumber;
+ const rows=fields.map(({name,owner,sel},i)=>({name,owner,state:sel.value,ref:'D0'+(i+1)+' / v'+(i===0?version:1)}));
+ let reasons=rows.filter(x=>x.state!=='Current').map(x=>x.name+' · '+x.state+' — '+x.owner+' to supply or resolve '+x.ref);
+ if(fund){let valid=$('cost').checkValidity()&&$('share').checkValidity()&&Number.isFinite(total+p);if(!valid||p!==80)reasons.push('Controller to reconcile amount and share against the 80% example policy.');
+ $('amount').textContent=valid?'Fund A  £'+(total*p/100).toFixed(2)+'   /   Co-investor  £'+(total*(100-p)/100).toFixed(2):'Enter whole pounds and a whole percentage between 0 and 100.'}
+ let snapshot={workflow:types[+$('flow').value][0],records:rows,allocation:fund?{total,p}:null};
+ if(review&&JSON.stringify(review)!==JSON.stringify(snapshot))stale=true;const changed=stale;
+ const status=reasons.length?'Hold':changed?'Review again':review?'Reviewed in simulation':'Ready for review';
+ $('status').textContent=status;$('issues').replaceChildren();
+ for(let x of reasons.length?reasons:rows.map(x=>x.ref+' · '+x.name+' — current')){let p=document.createElement('p');p.textContent=x;$('issues').append(p)}
+ $('change').textContent=changed?'The recorded review covers an earlier version. Recheck the differences before relying on it.':review?'Review recorded for this exact example. No action sent.':'Record a review when all checks pass. Then simulate a later amendment.';
+ $('sign').disabled=!!reasons.length||status==='Reviewed in simulation';
+ log.push({event,status,snapshot});$('history').replaceChildren(...log.slice(-5).map(x=>{let li=document.createElement('li');li.textContent=x.event+' · '+x.status;return li}));report={synthetic:true,status,reasons,snapshot,review,log};
+}
+$('event').onclick=()=>{version++;run('New source version '+version)};
+$('sign').onclick=()=>{stale=false;review=report.snapshot;run('Reviewer recorded')};$('flow').onchange=$('reset').onclick=draw;
+for(let id of ['cost','share'])$(id).oninput=()=>run('Allocation edited');
+$('download').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));a.download='faultline-case.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+const box=$('calc');['Cases / month','Minutes saved','Hourly cost £','Annual fee £'].forEach((title,i)=>{let d=document.createElement('div');d.innerHTML='<label for="v'+i+'">'+title+'</label><input type=number min=0 max=10000000 step=any id=v'+i+' value='+[150,18,75,18000][i]+'>';box.append(d)});
+function value(){let [n,t,c,fee]=Array.from(box.querySelectorAll('input'),a=>a.checkValidity()?a.valueAsNumber:NaN),h=n*t/5;$('value').textContent=Number.isFinite(h*c-fee)?h.toFixed(1)+' hours per year  /  £'+Math.round(h*c).toLocaleString('en-GB')+' capacity  /  £'+Math.round(h*c-fee).toLocaleString('en-GB')+' after fee':'Enter all four non-negative amounts.'}box.oninput=value;value();draw()
+</script></html>

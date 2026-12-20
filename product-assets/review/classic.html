@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Faultline Review</title><style>body{margin:auto;background:#f3f4fd;color:#1e2950;font:16px/1.5 system-ui}main{max-width:850px;margin:auto;padding:4%}h1{font:normal clamp(29px,5vw,45px) Georgia;margin:14px 0}small{letter-spacing:2px;color:#524597}input,select,textarea,button{padding:10px;border:1px solid #cacfe6;border-radius:6px;font-size:16px}input,select,textarea{display:block;width:100%;box-sizing:border-box;margin:5px 0 12px;color:inherit}button{background:#283767;color:white;margin:0 7px 7px 0;cursor:pointer}button:disabled{opacity:.5}#out{white-space:pre-wrap;background:#e4e6fa;padding:16px;margin:14px 0;border-left:4px solid #8172cd;overflow-wrap:anywhere}p,details{color:#495579}
+</style>
+<main><small>FAULTLINE　 /　 REVIEW STUDIO</small><h1>What supports this decision?</h1>
+<p>One case per run. Use synthetic records only. No model calls or automatic approvals.</p>
+<label>Workflow<select id="template"></select></label><label>Review date<input id="asof" type="date" value="2026-12-19"></label>
+<label>Required records, separated by commas<input id="policy"></label><label>Type | unique ID | effective date | last valid date | verified, draft or withdrawn<textarea id="rows" rows="5"></textarea></label>
+<p>The latest non-draft record replaces earlier ones of its type. Equal dates require review. You supply the verification status.</p>
+<button id="run">Check evidence</button><button id="load">Import published page</button><button id="export" disabled>Save review</button>
+<div id="out" aria-live="polite"></div>
+<details><summary>Confluence setup</summary>On a published page put each record in its own plain paragraph, starting with FL| followed by the row above. Use one workflow per page. Import after each change. Inputs are temporary.</details></main>
+<script>function assess(policy,records,date){
+ const key=s=>s.trim().toLowerCase();
+ const valid=s=>/^\d{4}-\d\d-\d\d$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
+ if(!valid(date))throw Error('Select a valid review date.');
+ const required=policy.split(',').map(key);
+ if(required.includes('')||new Set(required).size!==required.length)throw Error('Each requirement must be unique and named.');
+ const seen=new Set(), rows=[];
+ for(const line of records.split('\n').filter(s=>s.trim())){
+  let fields=line.split('|').map(s=>s.trim());
+  let [kind,id,from,to,status]=fields;
+  if(fields.length!==5||fields.some(s=>!s)||!valid(from)||!valid(to)||to<from||seen.has(key(id))||!['verified','draft','withdrawn'].includes(status)||!required.includes(key(kind)))throw Error('Check type, ID, dates or status on row '+(rows.length+1));
+  seen.add(key(id)); rows.push({kind:key(kind),id,from,to,status});
+ }
+ const checks=required.map(kind=>{
+  const group=rows.filter(x=>x.kind===kind&&x.from<=date&&x.status!=='draft').sort((a,b)=>b.from.localeCompare(a.from));
+  const x=group[0];
+  const result=!x?'missing':group[1]?.from===x.from?'conflicting dates':x.status==='withdrawn'?'withdrawn':x.to<date?'expired':'current';
+  return {kind,result,source:group.filter(y=>y.from===x.from).map(y=>y.id)};
+ });
+ return {date,checks,records:rows,outcome:checks.every(x=>x.result==='current')?'Ready for human review':'Hold'};
+}
+if(typeof module!=='undefined')module.exports=assess;
+</script><script>// Offline preview. npm run build replaces this file.
+</script><script>const el=id=>document.getElementById(id),tpl=el('template'),cases={
+'Procurement':['agreement','dispatch'],'Private credit':['waiver','conditions'],'Research integrity':['source','correction review'],'Learning':['submission','rubric'],'Wearable design':['consent','signal quality'],'Payments':['mandate','receipt'],'Custom':['evidence','confirmation']};
+for(const label of Object.keys(cases))tpl.add(new Option(label,label));
+let report;
+function reset(message='Inputs changed. Check again.'){report=null;el('export').disabled=true;el('out').textContent=message}
+function run(){try{report=assess(el('policy').value,el('rows').value,el('asof').value);el('out').textContent=[report.outcome,...report.checks.map(x=>x.kind+'  ·  '+x.result+'  '+x.source.join(', '))].join('\n');el('export').disabled=false}catch(e){reset(e.message)}}
+tpl.onchange=()=>{let a=cases[tpl.value];el('policy').value=a.join(', ');el('rows').value=a.map((x,i)=>[x,'REF-'+(i+1),'2026-01-01','2027-01-01',i?'draft':'verified'].join('|')).join('\n');run()};
+for(const x of ['policy','rows','asof'])el(x).oninput=()=>reset();
+el('run').onclick=run;
+el('load').disabled=!window.loadPage;
+el('load').onclick=async()=>{el('rows').value='';reset('Loading…');try{const data=await window.loadPage();if(!data)throw Error('No FL| paragraphs found.');el('rows').value=data;run()}catch(e){reset(e.message)}};
+el('export').onclick=()=>{if(!report)return;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({...report,workflow:tpl.value},null,2)],{type:'application/json'}));a.download='review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+tpl.onchange();
+</script></html>
