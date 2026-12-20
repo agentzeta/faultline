@@ -1,3 +1,10 @@
+# A voice interface for unresolved evidence
+
+An inbound ConversationRelay prototype lets a caller ask which evidence is missing. It works with two fictional cases and declines requests to act. The web preview explains the review logic. Live telephony and the dedicated licensed release are pending.
+
+[Product](https://agentzeta.github.io/faultline/product-assets/review/product.html) · [Marketing](https://agentzeta.github.io/faultline/product-assets/review/marketing.html) · [Showcase](https://agentzeta.github.io/faultline/product-assets/review/showcase.html) · [Investor pitch](https://agentzeta.github.io/faultline/product-assets/review/pitch.html) · [Standalone checklist](https://agentzeta.github.io/faultline/product-assets/review/classic.html)
+
+The linked product preview is a simulation. It is separate from competition-specific deployment requirements.
 # Faultline • Enterprise decision review
 
 Before a team shares a report, books an expense or acts on an exception, it needs to establish what supports that action and whether the approval is still current. Faultline gives reviewers a record of the supporting evidence and highlights changes that warrant another look.

@@ -1,0 +1,1 @@
+{"name":"faultline-hotline","private":true,"scripts":{"test":"node --test voice.test.cjs","start":"node server.cjs"},"dependencies":{"twilio":"^5.5.0","ws":"^8.18.0"}}
