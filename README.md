@@ -185,9 +185,8 @@ Built for the SubQ Contextmaxxing competition. Synthetic benchmark scenario; not
 ```
 
 
-
-
-
 Built with AI assistance for the SubQ Contextmaxxing competition. This is an experimental decision-support benchmark. It has no authority to approve shipments. Keep the API server local and all credentials outside Git.
 
 Team: 6.3 Astra , Gemini Hydrogen, SubQ Savant and 1 Human 
+
+License MIT/Apache-2.0
