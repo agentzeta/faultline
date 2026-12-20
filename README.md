@@ -1,3 +1,10 @@
+# Whole-archive evidence review
+
+The original study asked how far a long-context model could follow evidence distributed across an archive. The public films and benchmark documentation describe synthetic runs. The interactive product preview generalises the design. This branch is a retrospective guide created after the contest. It does not recreate the submitted commit.
+
+[Product](https://agentzeta.github.io/faultline/product-assets/review/product.html) · [Marketing](https://agentzeta.github.io/faultline/product-assets/review/marketing.html) · [Showcase](https://agentzeta.github.io/faultline/product-assets/review/showcase.html) · [Investor pitch](https://agentzeta.github.io/faultline/product-assets/review/pitch.html) · [Standalone checklist](https://agentzeta.github.io/faultline/product-assets/review/classic.html)
+
+The linked product preview is a simulation. It is separate from competition-specific deployment requirements.
 # Faultline • Enterprise decision review
 
 Before a team shares a report, books an expense or acts on an exception, it needs to establish what supports that action and whether the approval is still current. Faultline gives reviewers a record of the supporting evidence and highlights changes that warrant another look.
