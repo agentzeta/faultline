@@ -189,4 +189,4 @@ Built with AI assistance for the SubQ Contextmaxxing competition. This is an exp
 
 Team: 6.3 Astra , Gemini Hydrogen, SubQ Savant and 1 Human 
 
-License MIT/Apache-2.0
+License MIT + NO CLAUDE MITTNC 1.0 
