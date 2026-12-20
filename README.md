@@ -1,3 +1,10 @@
+# Evidence review inside Confluence
+
+A Forge macro checks dated records on a published Confluence page. It highlights missing, expired, withdrawn or conflicting evidence. The standalone checklist previews the logic. Forge distribution and judge installation require separate verification.
+
+[Product](https://agentzeta.github.io/faultline/product-assets/review/product.html) · [Marketing](https://agentzeta.github.io/faultline/product-assets/review/marketing.html) · [Showcase](https://agentzeta.github.io/faultline/product-assets/review/showcase.html) · [Investor pitch](https://agentzeta.github.io/faultline/product-assets/review/pitch.html) · [Standalone checklist](https://agentzeta.github.io/faultline/product-assets/review/classic.html)
+
+The linked product preview is a simulation. It is separate from competition-specific deployment requirements.
 # Faultline • Enterprise decision review
 
 Before a team shares a report, books an expense or acts on an exception, it needs to establish what supports that action and whether the approval is still current. Faultline gives reviewers a record of the supporting evidence and highlights changes that warrant another look.

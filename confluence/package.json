@@ -1,0 +1,1 @@
+{"name":"faultline-review","private":true,"scripts":{"build":"esbuild bridge.js --bundle --outfile=static/forge.js","test":"node --test check.test.cjs"},"dependencies":{"@forge/bridge":"latest"},"devDependencies":{"esbuild":"^0.25.0"}}

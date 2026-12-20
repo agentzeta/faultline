@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Faultline Review</title><link rel="stylesheet" href="style.css">
+<main><small>FAULTLINE　 /　 REVIEW STUDIO</small><h1>What supports this decision?</h1>
+<p>One case per run. Use synthetic records only. No model calls or automatic approvals.</p>
+<label>Workflow<select id="template"></select></label><label>Review date<input id="asof" type="date" value="2026-12-19"></label>
+<label>Required records, separated by commas<input id="policy"></label><label>Type | unique ID | effective date | last valid date | verified, draft or withdrawn<textarea id="rows" rows="5"></textarea></label>
+<p>The latest non-draft record replaces earlier ones of its type. Equal dates require review. You supply the verification status.</p>
+<button id="run">Check evidence</button><button id="load">Import published page</button><button id="export" disabled>Save review</button>
+<div id="out" aria-live="polite"></div>
+<details><summary>Confluence setup</summary>On a published page put each record in its own plain paragraph, starting with FL| followed by the row above. Use one workflow per page. Import after each change. Inputs are temporary.</details></main>
+<script src="check.js"></script><script src="forge.js"></script><script src="ui.js"></script></html>
