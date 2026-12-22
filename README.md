@@ -1,12 +1,23 @@
 # Faultline Review for Confluence
 
-**A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
+**Can you still rely on yesterday’s approval?**
 
-[Watch Pip on YouTube](https://youtu.be/Obs7yttZuXw) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+A page can still say “Approved” after a contract expires or someone withdraws a waiver. Faultline Review checks the dated records your team adds to a Confluence Cloud page against the date you plan to act.
 
-[![Pip demonstrates a missing legal sign-off in the local interface](product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
+The result is **Hold** or **Ready for human review**. A person makes the final decision.
 
-The video shows the local macro interface with simulated page responses. The standalone workbench uses the same decision rules with fictional records.
+## See Faultline Review in action
+
+**[Watch Pip’s product demo](https://youtu.be/Obs7yttZuXw)** · 1 min 33 sec
+
+See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back to an earlier date to see which amendment applied. The demo uses the local macro interface with simulated page responses.
+
+[![Watch Pip review two waivers](product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
+
+- **[Confluence Cloud publishing walkthrough](https://www.youtube.com/watch?v=no0rUV6YVss)** · See where Faultline Review fits on a Confluence page.
+- **[Interactive workbench](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
+
+[Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
 
 ## What a reviewer can check
 
