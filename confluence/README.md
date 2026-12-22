@@ -23,7 +23,6 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 - **Demo & Sandbox:** https://faultline-review-studio.ai.studio/
 
-- **Pip walks through 2 fictional use cases:** [https://youtu.be/Obs7yttZuXw]
 
 ## How it works (architecture in 3 lines)
 
