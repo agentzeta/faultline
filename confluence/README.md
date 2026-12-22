@@ -32,7 +32,7 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 **A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
-[Watch Pip on YouTube](([https://www.youtube.com/watch?v=no0rUV6YVss])) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+[Watch Pip on YouTube]([https://www.youtube.com/watch?v=no0rUV6YVss]) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
 
 [![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
 
