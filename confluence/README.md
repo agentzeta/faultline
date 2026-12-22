@@ -2,7 +2,15 @@
 
 **Faultline Review checks whether the records behind a decision on a Confluence page still hold on the date you plan to act.**
 
-Teams often record approvals in Confluence (“Approved”). Days or weeks later, a supporting amendment can expire or be withdrawn while a replacement stays in draft—leaving the page heading outdated. Faultline Review adds a Custom UI macro directly inside a Confluence Cloud page so a reviewer can import the page’s structured `FL|` records, choose a review date, and see whether the evidence supports **Ready for human review** or **Hold**.
+Can you still rely on yesterday's approval?
+
+Organisations make decisions based on contracts, policies, mandates and supporting records. Those records can expire, change or be withdrawn while the original approval remains visible.
+
+Faultline Review helps teams check whether the evidence behind a decision is still current before they act.
+
+It works directly inside Confluence Cloud. Teams add dated records to a page, and Faultline checks them against a chosen review date. Missing, expired, withdrawn or conflicting evidence is brought to the reviewer's attention.
+
+The result is Hold or Ready for human review. The final decision remains yours.
 
 A person always makes the final decision. Faultline Review performs **zero AI/LLM calls**, uses **no external backend**, and stores **no database of customer content**.
 
@@ -79,6 +87,8 @@ Run the check:
 Workflow: Custom
 Review date: 2026-12-19
 Required records: agreement, amendment, sign-off (keep the hyphen in sign-off)
+```
+
 
 Click Import published page → all three NQ- rows load and return Ready for human review with Save review enabled.
 Challenge the result: Change only the last verified to draft and click Check evidence → returns Hold (sign-off · missing).
