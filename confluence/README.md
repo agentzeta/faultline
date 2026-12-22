@@ -1,28 +1,28 @@
 # Faultline Review for Confluence Cloud
 
-**Faultline Review checks whether the records behind a decision on a Confluence page still hold on the date you plan to act.**
+**Can you still rely on yesterday’s approval?**
 
-Can you still rely on yesterday's approval?
+A page can still say “Approved” after a contract expires or someone withdraws a waiver. Faultline Review checks the dated records your team adds to a Confluence Cloud page against the date you plan to act.
 
-Organisations make decisions based on contracts, policies, mandates and supporting records. Those records can expire, change or be withdrawn while the original approval remains visible.
+The result is **Hold** or **Ready for human review**. A person makes the final decision.
 
-Faultline Review helps teams check whether the evidence behind a decision is still current before they act.
+## See Faultline Review in action
 
-It works directly inside Confluence Cloud. Teams add dated records to a page, and Faultline checks them against a chosen review date. Missing, expired, withdrawn or conflicting evidence is brought to the reviewer's attention.
+**[Watch Pip’s product demo](https://youtu.be/Obs7yttZuXw)** · 1 min 33 sec
 
-The result is Hold or Ready for human review. The final decision remains yours.
+See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back to an earlier date to see which amendment applied. The demo uses the local macro interface with simulated page responses.
 
-A person always makes the final decision. Faultline Review performs **zero AI/LLM calls**, uses **no external backend**, and stores **no database of customer content**.
+[![Watch Pip review two waivers](../product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
+
+- **[Confluence Cloud publishing walkthrough](https://www.youtube.com/watch?v=no0rUV6YVss)** · See where Faultline Review fits on a Confluence page.
+- **[Interactive workbench](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
+
+[Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+
+## Install on Confluence Cloud
 
 - **App ID:** `84625a4b-3f07-4bf1-9597-f51da64c91aa`
 - **Production Forge install link (Confluence Cloud):** [Install Faultline Review](https://developer.atlassian.com/console/install/84625a4b-3f07-4bf1-9597-f51da64c91aa?signature=AYABeG%2BmLNBzJBgPmcNFsU%2F9DPMAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBBM5xx7OeiEDl4q0KBqGSAQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDMA8XlJbrUDFz5NF6wIBEIA7uEmc%2F8kR%2FBbkmboy%2BUT22gJDEB98p3NzmnQeVRVUjO9mUYAOMyTgZkpZDpdcZwT8Tp4%2B%2F9RUVXsHTOAAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGhkWQS7z2rLUUTVgcT%2B31jAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMlQrUg%2BPQ53SJ5OS5AgEQgDuLxzlGHXg5t%2BJGEn4k%2Bnl%2BIrnQwanxSm0KHcoBruvZhSKjuH1Sog3QykO%2BLW%2BGCsFJimeKP5Oz9JoStQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAb5rkczE3p1uR5tDggzFOIAAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAx3tgWcF%2FDHNHLhv0MCARCAO1yfBf3eLQleN%2BuI3KJFTIXqLxgPakSDGuoRIsSp6fqIe6K9gU2YhntK2Spjh2hYP7njQvUdzkqu2vyrAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIh1DtZ%2BuIEToa3A2avCfH7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIy22WMGx6ZSp%2FA0jv6jjiPXZBo9zrcNeoG5sW9MTqaY0OX20raEMc8peh%2F2N7%2F4GmljxHORXuHLKyo6EgjqPI7FZg%3D&product=confluence)
-- **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://faultline-review-studio.ai.studio/)
-
-
-- **Video demo:** [Watch on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss)
-
-- **Demo & Sandbox:** https://faultline-review-studio.ai.studio/
-
 
 ## How it works (architecture in 3 lines)
 
@@ -30,14 +30,7 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 2. **Page import (`bridge.js` → `static/forge.js`):** On click, `@forge/bridge` gets the current page ID and fetches `/wiki/api/v2/pages/{id}?body-format=storage` using the **viewer’s own permissions**. It parses `<p>` tags containing lines starting with `FL|`.
 3. **Deterministic check (`static/check.js`):** In the browser, each required record type is evaluated for the chosen review date. Drafts and future-dated records are ignored. Among qualifying records, the latest effective date wins; equal dates flag a conflict; expired or withdrawn records return **Hold**.
 
-
-**A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
-
-[Watch Pip on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss) · [Interactive workbench](https://faultline-review-studio.ai.studio/) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
-
-[![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://www.youtube.com/watch?v=no0rUV6YVss)
-
-The video shows the local macro interface with simulated page responses. The standalone workbench uses the same decision rules with fictional records.
+The checks run without AI calls, an external backend or a shared database of customer content.
 
 ## What a reviewer can check
 
