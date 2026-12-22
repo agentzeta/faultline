@@ -23,6 +23,8 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 - **Demo & Sandbox:** https://faultline-review-studio.ai.studio/
 
+- **Pip walks through 2 fictional use cases:** https://studio.youtube.com/Obs7yttZuXw/edit
+
 ## How it works (architecture in 3 lines)
 
 1. **Confluence macro (`manifest.yml`):** Registers a Custom UI macro named **Faultline Review** (`faultline-review`) with a single scope: `read:page:confluence`.
