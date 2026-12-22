@@ -14,6 +14,7 @@ See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back
 
 [![Watch Pip review two waivers](../product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
 
+- **[Faultline storyboard walkthrough](https://youtu.be/WvpedGaE-uw)** · Follow a review step by step.
 - **[Confluence Cloud publishing walkthrough](https://www.youtube.com/watch?v=no0rUV6YVss)** · See where Faultline Review fits on a Confluence page.
 - **[Interactive workbench](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
 
