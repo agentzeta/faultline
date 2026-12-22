@@ -11,6 +11,8 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 - **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html)
 - **Video demo:** [Watch on YouTube](https://youtu.be/Obs7yttZuXw)
 
+- ** Demo & Sandbox:** https://faultline-review-studio.ai.studio/
+
 ## How it works (architecture in 3 lines)
 
 1. **Confluence macro (`manifest.yml`):** Registers a Custom UI macro named **Faultline Review** (`faultline-review`) with a single scope: `read:page:confluence`.
