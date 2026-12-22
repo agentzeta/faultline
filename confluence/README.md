@@ -1,4 +1,4 @@
-# Faultline Review for Confluence
+# Faultline Review for Confluence Cloud
 
 **A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
@@ -38,18 +38,6 @@ FL|dispatch|DSP2|2026-01-01|2027-01-01|verified
 
 [Explore two more waiver cases](docs/DEMO_FIXTURES.md)
 
-## Reading a result
-
-Each record contains a type, unique ID, effective date, last valid date and lowercase status. Use ISO calendar dates. The latest effective non-draft record of each required type counts. Ties require review. A withdrawal or expiry does not revive an older record.
-
-Inputs are temporary. Changing workflow loads sample data. Import again after publishing edits and check that the expected records appear. Save review downloads a local JSON file where permitted. Use only fictional data on a dedicated test page.
-
-The macro cannot authenticate a signature, detect an amendment absent from the page, or approve a transaction. A person makes the decision.
-
-[Privacy](PRIVACY.md) · [Evaluation terms](TERMS.md) · [Support](mailto:frontierstack@proton.me)
-
-
-# Faultline Review for Confluence Cloud
 
 **Faultline Review checks whether the records behind a decision on a Confluence page still hold on the date you plan to act.**
 
@@ -96,6 +84,7 @@ Run the check:
 Workflow: Custom
 Review date: 2026-12-19
 Required records: agreement, amendment, sign-off (keep the hyphen in sign-off)
+
 Click Import published page → all three NQ- rows load and return Ready for human review with Save review enabled.
 Challenge the result: Change only the last verified to draft and click Check evidence → returns Hold (sign-off · missing).
 More test fixtures (withdrawn amendment EW-AMD-02, same-day conflict, expired mandate): docs/DEMO_FIXTURES.md.
@@ -114,7 +103,9 @@ npx @forge/cli login
 npx @forge/cli deploy --environment production
 npx @forge/cli install --site <your-site>.atlassian.net --product confluence --environment production
 (If you also have Foundry installed globally as forge, always invoke Atlassian Forge via npx @forge/cli.)
-Files in confluence/
+
+## Files in confluence 
+
 Path	Purpose
 manifest.yml	Forge Custom UI macro definition, read:page:confluence scope, and registered App ID
 bridge.js	@forge/bridge page reader using Confluence REST API v2
@@ -124,7 +115,19 @@ static/ui.js	Workflow templates, form wiring, and local JSON export
 static/index.html / style.css	Custom UI macro interface
 check.test.cjs	8 Node.js unit tests covering all verdict paths and validation errors
 docs/DEMO_FIXTURES.md	North Quay & East Wharf fictional walkthrough cases
-PRIVACY.md / TERMS.md	Evaluation privacy policy and terms
+
+
+
+## Reading a result
+
+Each record contains a type, unique ID, effective date, last valid date and lowercase status. Use ISO calendar dates. The latest effective non-draft record of each required type counts. Ties require review. A withdrawal or expiry does not revive an older record.
+
+Inputs are temporary. Changing workflow loads sample data. Import again after publishing edits and check that the expected records appear. Save review downloads a local JSON file where permitted. Use only fictional data on a dedicated test page.
+
+The macro cannot authenticate a signature, detect an amendment absent from the page, or approve a transaction. A person makes the decision.
+
+[Privacy](PRIVACY.md) · [Evaluation terms](TERMS.md) · [Support](mailto:frontierstack@proton.me)
+
 Support & privacy contact: frontierstack@proton.me · Use fictional data only on dedicated test pages.
 
 
