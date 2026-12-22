@@ -6,6 +6,8 @@
 
 [![Pip demonstrates a missing legal sign-off in the local interface](product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
 
+App and viewing Materials for judges: https://faultline-review-studio.ai.studio
+
 The video shows the local macro interface with simulated page responses. The standalone workbench uses the same decision rules with fictional records.
 
 ## What a reviewer can check
