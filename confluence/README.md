@@ -16,7 +16,7 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 - **App ID:** `84625a4b-3f07-4bf1-9597-f51da64c91aa`
 - **Production Forge install link (Confluence Cloud):** [Install Faultline Review](https://developer.atlassian.com/console/install/84625a4b-3f07-4bf1-9597-f51da64c91aa?signature=AYABeG%2BmLNBzJBgPmcNFsU%2F9DPMAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBBM5xx7OeiEDl4q0KBqGSAQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDMA8XlJbrUDFz5NF6wIBEIA7uEmc%2F8kR%2FBbkmboy%2BUT22gJDEB98p3NzmnQeVRVUjO9mUYAOMyTgZkpZDpdcZwT8Tp4%2B%2F9RUVXsHTOAAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGhkWQS7z2rLUUTVgcT%2B31jAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMlQrUg%2BPQ53SJ5OS5AgEQgDuLxzlGHXg5t%2BJGEn4k%2Bnl%2BIrnQwanxSm0KHcoBruvZhSKjuH1Sog3QykO%2BLW%2BGCsFJimeKP5Oz9JoStQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAb5rkczE3p1uR5tDggzFOIAAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAx3tgWcF%2FDHNHLhv0MCARCAO1yfBf3eLQleN%2BuI3KJFTIXqLxgPakSDGuoRIsSp6fqIe6K9gU2YhntK2Spjh2hYP7njQvUdzkqu2vyrAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIh1DtZ%2BuIEToa3A2avCfH7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIy22WMGx6ZSp%2FA0jv6jjiPXZBo9zrcNeoG5sW9MTqaY0OX20raEMc8peh%2F2N7%2F4GmljxHORXuHLKyo6EgjqPI7FZg%3D&product=confluence)
-- **Standalone browser preview (no Confluence site needed):** [Interactive workbench]([https://faultline-review-studio.ai.studio/])
+- **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://faultline-review-studio.ai.studio/)
 
 
 - **Video demo:** [Watch on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss)
@@ -33,7 +33,7 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 **A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
-[Watch Pip on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+[Watch Pip on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss) · [Interactive workbench](https://faultline-review-studio.ai.studio/) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
 
 [![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://www.youtube.com/watch?v=no0rUV6YVss)
 
