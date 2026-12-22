@@ -19,7 +19,7 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 - **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html)
 
 
-- **Video demo:** [Watch on YouTube]([https://youtu.be/Obs7yttZuXw])(https://www.youtube.com/watch?v=no0rUV6YVss)
+- **Video demo:** [Watch on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss)
 
 - **Demo & Sandbox:** https://faultline-review-studio.ai.studio/
 
@@ -32,9 +32,9 @@ A person always makes the final decision. Faultline Review performs **zero AI/LL
 
 **A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
-[Watch Pip on YouTube]([https://www.youtube.com/watch?v=no0rUV6YVss]) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+[Watch Pip on YouTube](https://www.youtube.com/watch?v=no0rUV6YVss) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
 
-[![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
+[![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://www.youtube.com/watch?v=no0rUV6YVss)
 
 The video shows the local macro interface with simulated page responses. The standalone workbench uses the same decision rules with fictional records.
 
