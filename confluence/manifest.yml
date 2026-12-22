@@ -12,5 +12,6 @@ permissions:
   scopes:
     - read:page:confluence
 app:
+  id: ari:cloud:ecosystem::app/84625a4b-3f07-4bf1-9597-f51da64c91aa
   runtime:
     name: nodejs22.x
