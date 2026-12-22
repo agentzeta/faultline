@@ -1,20 +1,49 @@
 # Faultline Review for Confluence
 
-Forge Custom UI macro for business teams. Use a published page, one decision per page. A reviewer defines required record types. The macro retrieves the current published page as the viewer and checks dated records against a chosen review date. It cannot validate signatures or authorise an action. No model, backend or external storage required.
+**A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
-## Install from source
+[Watch Pip on YouTube](https://youtu.be/Obs7yttZuXw) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
 
-Use Node 22 or 24 with npm. Install the Forge CLI with npm install -g @forge/cli. Run forge login with an Atlassian API token, then npm ci, npm test, npm run build, forge register, forge lint, forge deploy and forge install. Choose Confluence on a developer site where you are an admin. Registration supplies app.id. Keep the registered manifest locally. Never reuse a stranger's app ID.
+[![Pip demonstrates a missing legal sign-off in the local interface](../product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
 
-## Judge walkthrough
+The video shows the local macro interface with simulated page responses. The standalone workbench uses the same decision rules with fictional records.
 
-Install via the developer console distribution link. Add these as separate plain paragraphs to a blank Confluence page. Insert /Faultline Review and publish.
+## What a reviewer can check
 
-    FL|agreement|AGR1|2026-01-01|2027-01-01|verified
-    FL|dispatch|DSP1|2026-01-01|2027-01-01|draft
+| Team | Question | Follow-up |
+| --- | --- | --- |
+| Procurement | Is dispatch confirmed? | Ask the carrier for a final record if only a draft exists. |
+| Legal | Does the exception still apply? | Inspect the withdrawal that replaced the original amendment. |
+| Finance | Was the mandate current on the payment date? | Request a renewal if it had expired. |
+| Research | Is the correction review complete? | Find the missing review before circulating the report. |
 
-Choose Procurement and 19 December 2026. Click Import published page. Expect Hold for missing dispatch. Change draft to verified in the page, republish and reload the macro before importing again. Expect Ready for human review. Add another distinct dispatch ID on the same date. Reimport and expect conflicting dates. Save review exports a local JSON if iframe permissions allow. The examples are synthetic. Each template starts with local examples and any switch resets the input. Imports read plain FL| paragraphs only. Compare imported rows with the source before relying on output. This prototype has no shared settings or audit persistence.
+## What Forge does
 
-## Acceptance
+Forge is Atlassian’s platform for extending products such as Confluence Cloud. Faultline is a Custom UI macro. When the viewer imports a published page, Forge Bridge supplies the page context and requests its storage body through Confluence REST API v2 under the viewer’s permissions. The macro requests read:page:confluence. JavaScript checks structured paragraphs in the browser. The user supplies verification statuses. There is no model call, external backend or shared results database.
 
-Require correct missing, withdrawn, expired, conflicting and current classifications. Deployment and distribution must be tested on a second site before submitting. No claimed bonus integrations.
+## Try it on a test site
+
+1. A site administrator opens the supplied installation link, selects the Confluence Cloud test site and reviews the read permission. No API keys or extra integrations are needed.
+2. Create a blank page with one case. Paste each line below as its own plain paragraph, outside a code block. Insert /Faultline Review and publish.
+
+FL|agreement|AGR1|2026-01-01|2027-01-01|verified
+
+FL|dispatch|DSP1|2026-01-01|2027-01-01|draft
+
+3. In page view select Procurement, set 19 December 2026 and choose **Import published page**. Expect **Hold** and a missing dispatch.
+4. On the page change draft to verified. Publish, reload, select the workflow and date again and reimport. Expect **Ready for human review**.
+5. Add the following separate paragraph, republish and reimport. Expect **Hold** with conflicting dates and both dispatch IDs.
+
+FL|dispatch|DSP2|2026-01-01|2027-01-01|verified
+
+[Explore two more waiver cases](docs/DEMO_FIXTURES.md)
+
+## Reading a result
+
+Each record contains a type, unique ID, effective date, last valid date and lowercase status. Use ISO calendar dates. The latest effective non-draft record of each required type counts. Ties require review. A withdrawal or expiry does not revive an older record.
+
+Inputs are temporary. Changing workflow loads sample data. Import again after publishing edits and check that the expected records appear. Save review downloads a local JSON file where permitted. Use only fictional data on a dedicated test page.
+
+The macro cannot authenticate a signature, detect an amendment absent from the page, or approve a transaction. A person makes the decision.
+
+[Privacy](PRIVACY.md) · [Evaluation terms](TERMS.md) · [Support](mailto:frontierstack@proton.me)
