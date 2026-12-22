@@ -1,5 +1,23 @@
 # Faultline Review for Confluence Cloud
 
+**Faultline Review checks whether the records behind a decision on a Confluence page still hold on the date you plan to act.**
+
+Teams often record approvals in Confluence (“Approved”). Days or weeks later, a supporting amendment can expire or be withdrawn while a replacement stays in draft—leaving the page heading outdated. Faultline Review adds a Custom UI macro directly inside a Confluence Cloud page so a reviewer can import the page’s structured `FL|` records, choose a review date, and see whether the evidence supports **Ready for human review** or **Hold**.
+
+A person always makes the final decision. Faultline Review performs **zero AI/LLM calls**, uses **no external backend**, and stores **no database of customer content**.
+
+- **App ID:** `84625a4b-3f07-4bf1-9597-f51da64c91aa`
+- **Production Forge install link (Confluence Cloud):** [Install Faultline Review](https://developer.atlassian.com/console/install/84625a4b-3f07-4bf1-9597-f51da64c91aa?signature=AYABeG%2BmLNBzJBgPmcNFsU%2F9DPMAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBBM5xx7OeiEDl4q0KBqGSAQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDMA8XlJbrUDFz5NF6wIBEIA7uEmc%2F8kR%2FBbkmboy%2BUT22gJDEB98p3NzmnQeVRVUjO9mUYAOMyTgZkpZDpdcZwT8Tp4%2B%2F9RUVXsHTOAAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGhkWQS7z2rLUUTVgcT%2B31jAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMlQrUg%2BPQ53SJ5OS5AgEQgDuLxzlGHXg5t%2BJGEn4k%2Bnl%2BIrnQwanxSm0KHcoBruvZhSKjuH1Sog3QykO%2BLW%2BGCsFJimeKP5Oz9JoStQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAb5rkczE3p1uR5tDggzFOIAAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAx3tgWcF%2FDHNHLhv0MCARCAO1yfBf3eLQleN%2BuI3KJFTIXqLxgPakSDGuoRIsSp6fqIe6K9gU2YhntK2Spjh2hYP7njQvUdzkqu2vyrAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIh1DtZ%2BuIEToa3A2avCfH7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIy22WMGx6ZSp%2FA0jv6jjiPXZBo9zrcNeoG5sW9MTqaY0OX20raEMc8peh%2F2N7%2F4GmljxHORXuHLKyo6EgjqPI7FZg%3D&product=confluence)
+- **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html)
+- **Video demo:** [Watch on YouTube](https://youtu.be/Obs7yttZuXw)
+
+## How it works (architecture in 3 lines)
+
+1. **Confluence macro (`manifest.yml`):** Registers a Custom UI macro named **Faultline Review** (`faultline-review`) with a single scope: `read:page:confluence`.
+2. **Page import (`bridge.js` → `static/forge.js`):** On click, `@forge/bridge` gets the current page ID and fetches `/wiki/api/v2/pages/{id}?body-format=storage` using the **viewer’s own permissions**. It parses `<p>` tags containing lines starting with `FL|`.
+3. **Deterministic check (`static/check.js`):** In the browser, each required record type is evaluated for the chosen review date. Drafts and future-dated records are ignored. Among qualifying records, the latest effective date wins; equal dates flag a conflict; expired or withdrawn records return **Hold**.
+
+
 **A waiver can say “approved” long after someone withdraws it.** Faultline helps a reviewer identify the record that applies on a chosen date and ask for anything missing.
 
 [Watch Pip on YouTube](https://youtu.be/Obs7yttZuXw) · [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
@@ -16,10 +34,6 @@ The video shows the local macro interface with simulated page responses. The sta
 | Legal | Does the exception still apply? | Inspect the withdrawal that replaced the original amendment. |
 | Finance | Was the mandate current on the payment date? | Request a renewal if it had expired. |
 | Research | Is the correction review complete? | Find the missing review before circulating the report. |
-
-## What Forge does
-
-Forge is Atlassian’s platform for extending products such as Confluence Cloud. Faultline is a Custom UI macro. When the viewer imports a published page, Forge Bridge supplies the page context and requests its storage body through Confluence REST API v2 under the viewer’s permissions. The macro requests read:page:confluence. JavaScript checks structured paragraphs in the browser. The user supplies verification statuses. There is no model call, external backend or shared results database.
 
 ## Try it on a test site
 
@@ -38,27 +52,6 @@ FL|dispatch|DSP2|2026-01-01|2027-01-01|verified
 
 [Explore two more waiver cases](docs/DEMO_FIXTURES.md)
 
-
-**Faultline Review checks whether the records behind a decision on a Confluence page still hold on the date you plan to act.**
-
-Teams often record approvals in Confluence (“Approved”). Days or weeks later, a supporting amendment can expire or be withdrawn while a replacement stays in draft—leaving the page heading outdated. Faultline Review adds a Custom UI macro directly inside a Confluence Cloud page so a reviewer can import the page’s structured `FL|` records, choose a review date, and see whether the evidence supports **Ready for human review** or **Hold**.
-
-A person always makes the final decision. Faultline Review performs **zero AI/LLM calls**, uses **no external backend**, and stores **no database of customer content**.
-
-- **App ID:** `84625a4b-3f07-4bf1-9597-f51da64c91aa`
-- **Production Forge install link (Confluence Cloud):** [Install Faultline Review](https://developer.atlassian.com/console/install/84625a4b-3f07-4bf1-9597-f51da64c91aa?signature=AYABeG%2BmLNBzJBgPmcNFsU%2F9DPMAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBBM5xx7OeiEDl4q0KBqGSAQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDMA8XlJbrUDFz5NF6wIBEIA7uEmc%2F8kR%2FBbkmboy%2BUT22gJDEB98p3NzmnQeVRVUjO9mUYAOMyTgZkpZDpdcZwT8Tp4%2B%2F9RUVXsHTOAAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgGhkWQS7z2rLUUTVgcT%2B31jAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMlQrUg%2BPQ53SJ5OS5AgEQgDuLxzlGHXg5t%2BJGEn4k%2Bnl%2BIrnQwanxSm0KHcoBruvZhSKjuH1Sog3QykO%2BLW%2BGCsFJimeKP5Oz9JoStQAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAb5rkczE3p1uR5tDggzFOIAAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAx3tgWcF%2FDHNHLhv0MCARCAO1yfBf3eLQleN%2BuI3KJFTIXqLxgPakSDGuoRIsSp6fqIe6K9gU2YhntK2Spjh2hYP7njQvUdzkqu2vyrAgAAAAAMAAAQAAAAAAAAAAAAAAAAAIh1DtZ%2BuIEToa3A2avCfH7%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADIy22WMGx6ZSp%2FA0jv6jjiPXZBo9zrcNeoG5sW9MTqaY0OX20raEMc8peh%2F2N7%2F4GmljxHORXuHLKyo6EgjqPI7FZg%3D&product=confluence)
-- **Standalone browser preview (no Confluence site needed):** [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html)
-- **Video demo:** [Watch on YouTube](https://youtu.be/Obs7yttZuXw)
-
----
-
-## How it works (architecture in 3 lines)
-
-1. **Confluence macro (`manifest.yml`):** Registers a Custom UI macro named **Faultline Review** (`faultline-review`) with a single scope: `read:page:confluence`.
-2. **Page import (`bridge.js` → `static/forge.js`):** On click, `@forge/bridge` gets the current page ID and fetches `/wiki/api/v2/pages/{id}?body-format=storage` using the **viewer’s own permissions**. It parses `<p>` tags containing lines starting with `FL|`.
-3. **Deterministic check (`static/check.js`):** In the browser, each required record type is evaluated for the chosen review date. Drafts and future-dated records are ignored. Among qualifying records, the latest effective date wins; equal dates flag a conflict; expired or withdrawn records return **Hold**.
-
----
 
 ## Record format
 
