@@ -1,28 +1,24 @@
-# Faultline · Product and research catalogue
+# Faultline Review for Confluence Cloud
 
-**[Product app](https://agentzeta.github.io/faultline/product.html) · [Industry guide](https://agentzeta.github.io/faultline/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/showcase.html)**
+**[Open the Faultline Review showcase ↗](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html)**
 
-These links target the project Pages site. [Local launch and build instructions](docs/DEPLOY_AND_PUSH.md) also work without a hosted backend.
+An approval may still be on the page after the evidence changes. Explore a fictional review, change a record and see which questions a person needs to resolve.
 
-![Product overview](docs/agent-fault-overview.png)
+| Open in your browser | What to expect |
+| --- | --- |
+| [Product overview](https://agentzeta.github.io/faultline/product-assets/confluence/index.html) | Follow one waiver through a withdrawal and a draft replacement. |
+| [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) | Change a draft to verified and run the check again. Try five sample cases. |
+| [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/screening.html) | Watch Pip, step through the storyboard or see publishing in Confluence. |
+| [Business use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) | See what procurement, legal, finance and research teams can check. |
+| [Investor brief](https://agentzeta.github.io/faultline/product-assets/confluence/investors.html) | Explore the first customer, the adoption challenge and a proposed pilot. |
+| [Pitch deck](https://agentzeta.github.io/faultline/product-assets/confluence/pitch.html) | Present the review workflow slide by slide or print the deck. |
 
-## Start with a decision
+## Watch the walkthroughs
 
-Open the workbench and load the recorded replay. Follow an order from a signed instruction to its carrier receipt. A missing confirmation should change what a reviewer does next.
+[![Watch Pip’s product demo](https://agentzeta.github.io/faultline/product-assets/confluence/media/cover.jpg)](https://youtu.be/Obs7yttZuXw)
 
-| Audience | Start here |
-|---|---|
-| Operations, risk and legal | [Agent FAULT film](media/Faultline_Prize_Demo.mp4) · [Brief](media/Faultline_Brief.pdf) · [Gemini PDF version](media/Faultline_Brief_Gemini.pdf) |
-| Product and engineering | [Workbench film](media/Faultline_Hackathon_Demo.mp4) · [Reproduction](docs/reproduce.md) · [New console setup](docs/DEPLOY_AND_PUSH.md) |
-| Research | [Essay](docs/ARTICLE_MEDIUM_FRONTIER_STACK.md) · [Methods](docs/experiment.md) · [Saved pair](evidence/api) · [Playground](media/Faultline_Playground.html) |
-| Short demos | [Motion](media/Faultline_Motion.mp4) · [Original slides](media/Faultline_Demo.mp4) · [Interactive](media/Faultline_Demo.html) · [X](https://x.com/misskhan/status/2134130092087324876) |
+1. [Pip’s product demo](https://youtu.be/Obs7yttZuXw) shows the local interface with simulated page responses.
+2. [Storyboard walkthrough](https://youtu.be/WvpedGaE-uw) follows the review step by step.
+3. [Confluence Cloud walkthrough](https://youtu.be/no0rUV6YVss) covers publishing in Confluence.
 
-![Recorded workbench](docs/faultline-workbench.png)
-
-## The decision rule
-
-For this exercise we require both routes to be documented. The revised output matched 31 of 32 endpoint pairs. All 115 quotations appeared in their source documents. Only 19 orders passed the stricter check. The extra check was introduced after inspecting model behaviour.
-
-![Review guide](docs/review-guide.png)
-
-[Version notes](docs/INTEGRATION.md) · [All media and earlier bundles](media) · [Workflow](docs/workflow.svg) · [Earlier app](web) · [Current source](https://github.com/agentzeta/faultline/archive/refs/heads/main.zip)
+[Interactive studio](https://faultline-review-studio.ai.studio/) · [Forge installation and test cases](https://github.com/agentzeta/faultline/tree/competition-codegeist/confluence) · [Devpost project](https://devpost.com/software/faultline-review)
