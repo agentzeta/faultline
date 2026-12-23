@@ -16,9 +16,19 @@ See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back
 
 - **[Faultline storyboard walkthrough](https://youtu.be/WvpedGaE-uw)** · Follow a review step by step.
 - **[Confluence Cloud publishing walkthrough](https://www.youtube.com/watch?v=no0rUV6YVss)** · See where Faultline Review fits on a Confluence page.
-- **[Interactive workbench](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
+- **[Interactive studio](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
 
-[Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+### [Explore the Faultline Review showcase](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html)
+
+| Open the live page | What you can do |
+| --- | --- |
+| [Product overview](https://agentzeta.github.io/faultline/product-assets/confluence/index.html) | Follow a decision through an amendment and a withdrawal. |
+| [Interactive workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) | Change a record and run one of five example checks. |
+| [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/screening.html) | Play the captioned Pip demo or choose another walkthrough. |
+| [Business use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) | Explore decisions in finance, software, research and operations. |
+| [Investor brief](https://agentzeta.github.io/faultline/product-assets/confluence/investors.html) | Read the adoption case and pilot plan. |
+| [Pitch deck](https://agentzeta.github.io/faultline/product-assets/confluence/pitch.html) | Present the slides or print a copy. |
+| [Faultline Review on Devpost](https://devpost.com/software/faultline-review) | Read the Codegeist project story and see the gallery. |
 
 ## Install on Confluence Cloud
 
@@ -66,37 +76,27 @@ Each record sits on its own plain paragraph on a **standard Confluence Page** (n
 
 ```text
 FL|<type>|<unique-id>|<effective-date>|<last-valid-date>|<status>
-<type> — e.g. agreement, amendment, sign-off, dispatch, mandate, receipt (exact spelling and hyphens must match Required records).
-<unique-id> — unique reference string (duplicates are rejected).
-<effective-date> / <last-valid-date> — ISO calendar dates (YYYY-MM-DD); end date must be on or after start date.
-<status> — lowercase verified, draft, or withdrawn.
-Quick test on Confluence Cloud (3 minutes)
-No API keys, external credentials, or setup screens are required.
-Install: Sign in as a Confluence Cloud site administrator, open the installation link above, select your Confluence Cloud site from the dropdown to enable Install, review the single read:page:confluence permission, and click Install.
-Create a standard Page (click + Create → Page, not a Live doc). Paste each line below as its own plain paragraph (Enter, not Shift+Enter, outside a code block):
-Text
+```
+
+Use one paragraph per record. Match the type to a required record, including any hyphens. Give each record a unique ID. Enter dates as YYYY-MM-DD, with the last valid date on or after the effective date. Use lowercase `verified`, `draft` or `withdrawn`.
+
+### Try a policy waiver
+
+On a separate test page, add these three paragraphs, insert the macro and publish.
+
+```text
 FL|agreement|NQ-AGR-41|2026-12-01|2027-01-31|verified
 FL|amendment|NQ-AMD-02|2026-12-01|2027-01-31|verified
 FL|sign-off|NQ-LEGAL-19|2026-12-01|2027-01-31|verified
-Insert the macro: Click the + icon on the editor toolbar, search Faultline, and select Faultline Review.
-Publish the page (blue Publish / Update button in the top right).
-Run the check:
-Workflow: Custom
-Review date: 2026-12-19
-Required records: agreement, amendment, sign-off (keep the hyphen in sign-off)
 ```
 
+Select **Custom**, choose **19 December 2026**, enter **agreement, amendment, sign-off** and select **Import published page**. Expect **Ready for human review**. In the imported records, change the last `verified` to `draft` and select **Check evidence**. Expect **Hold** for the missing sign-off. Editing the preview leaves the published page unchanged.
 
-Click Import published page → all three NQ- rows load and return Ready for human review with Save review enabled.
-Challenge the result: Change only the last verified to draft and click Check evidence → returns Hold (sign-off · missing).
-More test fixtures (withdrawn amendment EW-AMD-02, same-day conflict, expired mandate): docs/DEMO_FIXTURES.md.
-What the macro does not do
-Does not authenticate signatures, read external systems, or detect an amendment nobody wrote on the page.
-Does not monitor edits continuously—reimport after publishing page changes.
-Does not approve transactions, shipments, or legal waivers.
-Holds inputs temporarily in the browser (refreshing resets the form). Use Save review to export a local JSON snapshot.
-Build, test, and deploy (developers)
-Bash
+## Developer setup
+
+To build and test locally, run the first three commands. The remaining commands deploy the registered app for authorised maintainers. Site administrators can use the installation link above instead.
+
+```bash
 cd confluence
 npm install
 npm run build        # bundles bridge.js -> static/forge.js via esbuild
@@ -104,21 +104,20 @@ npm test             # runs 8 deterministic unit tests in check.test.cjs
 npx @forge/cli login
 npx @forge/cli deploy --environment production
 npx @forge/cli install --site <your-site>.atlassian.net --product confluence --environment production
-(If you also have Foundry installed globally as forge, always invoke Atlassian Forge via npx @forge/cli.)
+```
 
-## Files in confluence 
+## Source files
 
-Path	Purpose
-manifest.yml	Forge Custom UI macro definition, read:page:confluence scope, and registered App ID
-bridge.js	@forge/bridge page reader using Confluence REST API v2
-static/forge.js	Bundled browser output of bridge.js (built via npm run build)
-static/check.js	Deterministic rule evaluator (assess)
-static/ui.js	Workflow templates, form wiring, and local JSON export
-static/index.html / style.css	Custom UI macro interface
-check.test.cjs	8 Node.js unit tests covering all verdict paths and validation errors
-docs/DEMO_FIXTURES.md	North Quay & East Wharf fictional walkthrough cases
-
-
+| Path | Purpose |
+| --- | --- |
+| `manifest.yml` | Forge Custom UI macro definition, read:page:confluence scope, and registered App ID |
+| `bridge.js` | @forge/bridge page reader using Confluence REST API v2 |
+| `static/forge.js` | Bundled browser output of bridge.js (built via npm run build) |
+| `static/check.js` | Deterministic rule evaluator (assess) |
+| `static/ui.js` | Workflow templates, form wiring, and local JSON export |
+| `static/index.html / style.css` | Custom UI macro interface |
+| `check.test.cjs` | 8 Node.js unit tests covering all verdict paths and validation errors |
+| `docs/DEMO_FIXTURES.md` | North Quay & East Wharf fictional walkthrough cases |
 
 ## Reading a result
 
@@ -129,13 +128,3 @@ Inputs are temporary. Changing workflow loads sample data. Import again after pu
 The macro cannot authenticate a signature, detect an amendment absent from the page, or approve a transaction. A person makes the decision.
 
 [Privacy](PRIVACY.md) · [Evaluation terms](TERMS.md) · [Support](mailto:frontierstack@proton.me)
-
-Support & privacy contact: frontierstack@proton.me · Use fictional data only on dedicated test pages.
-
-
-
-
-
-
-
-
