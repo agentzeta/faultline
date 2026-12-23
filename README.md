@@ -8,6 +8,8 @@ The result is **Hold** or **Ready for human review**. A person makes the final d
 
 ## See Faultline Review in action
 
+**[Open the full showcase ↗](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html)**
+
 **[Watch Pip’s product demo](https://youtu.be/Obs7yttZuXw)** · 1 min 33 sec
 
 See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back to an earlier date to see which amendment applied. The demo uses the local macro interface with simulated page responses.
@@ -18,7 +20,7 @@ See why a missing legal sign-off puts a review on **Hold**. Then follow Pip back
 - **[Confluence Cloud publishing walkthrough](https://www.youtube.com/watch?v=no0rUV6YVss)** · See where Faultline Review fits on a Confluence page.
 - **[Interactive workbench](https://faultline-review-studio.ai.studio/)** · Change a record or review date and check the result yourself. No Confluence account needed.
 
-[Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Product pitch](https://agentzeta.github.io/faultline/product-assets/confluence/investor.html)
+[Showcase](https://agentzeta.github.io/faultline/product-assets/confluence/showcase.html) · [Workbench](https://agentzeta.github.io/faultline/product-assets/confluence/product.html) · [Screening room](https://agentzeta.github.io/faultline/product-assets/confluence/screening.html) · [Use cases](https://agentzeta.github.io/faultline/product-assets/confluence/marketing.html) · [Investor brief](https://agentzeta.github.io/faultline/product-assets/confluence/investors.html) · [Pitch deck](https://agentzeta.github.io/faultline/product-assets/confluence/pitch.html)
 
 ## What a reviewer can check
 
@@ -60,6 +62,6 @@ The macro cannot authenticate a signature, detect an amendment absent from the p
 
 [Privacy](https://github.com/agentzeta/faultline/blob/competition-codegeist/confluence/PRIVACY.md) · [Evaluation terms](https://github.com/agentzeta/faultline/blob/competition-codegeist/confluence/TERMS.md) · [Support](mailto:frontierstack@proton.me)
 
-[Forge source](https://github.com/agentzeta/faultline/tree/competition-codegeist/confluence) · [Enterprise Review Studio](https://agentzeta.github.io/faultline/product-assets/review/product.html) · [Original screening room](https://agentzeta.github.io/faultline/showcase.html)
+[Forge source](https://github.com/agentzeta/faultline/tree/competition-codegeist/confluence)
 
 License MIT + NO CLAUDE MITTNC 1.0
